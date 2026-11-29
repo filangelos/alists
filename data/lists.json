@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-11-28T14:17:38Z",
+ "generated": "2026-11-29T14:20:53Z",
  "lists": [
   {
    "count": 83,
@@ -2571,12 +2571,12 @@
    "address": "Quince Bakery, 267 New N Rd, London N1 7AA, United Kingdom",
    "cid": "4947973036831604463",
    "city": "London",
-   "lat": 51.5372129,
+   "lat": 51.537212999999994,
    "lists": [
     "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.0911139,
+   "lng": -0.0911138,
    "mid": "/g/11y7sjc05q",
    "name": "Basket Press Wine Bar",
    "note": "",
@@ -3894,12 +3894,12 @@
    "address": "267 New N Rd, London N1 7AA, United Kingdom",
    "cid": "1165035078253670438",
    "city": "London",
-   "lat": 51.5372129,
+   "lat": 51.537212999999994,
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.0911139,
+   "lng": -0.0911138,
    "mid": "/g/11vsnmswch",
    "name": "Quince Bakery",
    "note": "",
@@ -11587,12 +11587,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.746184899999996,
+   "lat": 51.7461852,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2564486,
+   "lng": -1.2565145,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -27511,7 +27511,7 @@
    "address": "31 Kensington Park Rd, London W11 2EU, United Kingdom",
    "cid": "1320411615308038948",
    "city": "London",
-   "lat": 51.5154169,
+   "lat": 51.515417,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
