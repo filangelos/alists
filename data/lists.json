@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 563,
+   "count": 565,
    "flag": "🇬🇧",
    "key": "london",
    "lat": 51.516958,
-   "lng": -0.12562,
+   "lng": -0.12561,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-11-29T14:20:53Z",
+ "generated": "2026-11-30T17:01:49Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 582,
+   "count": 584,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -6772,8 +6772,9 @@
    "type": "other"
   },
   {
+   "added": "2026-11-30",
    "address": "89 E 42nd St, New York, NY 10017, United States",
-   "cid": "-3624795971886924379",
+   "cid": "7447448113433013849",
    "city": "New York",
    "lat": 40.752714,
    "lists": [
@@ -24633,11 +24634,11 @@
    "address": "Oakeshott Ave, London N6 6EP, United Kingdom",
    "cid": "-7963036478881280271",
    "city": "London",
-   "lat": 51.5655395,
+   "lat": 51.565770799999996,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.1498582,
+   "lng": -0.1473166,
    "mid": "/m/034t3f",
    "name": "Holly Lodge Estate",
    "note": "",
@@ -25214,6 +25215,42 @@
    "lng": -0.0888847,
    "mid": "/g/1wv_rpqm",
    "name": "Bank Station",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-11-30",
+   "address": "Barbican Centre, Level 2 Silk St, Barbican, London EC2Y 8DS, United Kingdom",
+   "cid": "-8261498821261370270",
+   "city": "London",
+   "lat": 51.5195417,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.0934387,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11p1md6v45",
+   "name": "Spiritland at the Barbican",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-11-30",
+   "address": "4 Adam's Ct, London EC2N 1DX, United Kingdom",
+   "cid": "-8527071967319418684",
+   "city": "London",
+   "lat": 51.514566699999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.08461779999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11zbkrf73v",
+   "name": "kōhmi.",
    "note": "",
    "type": "other"
   },
@@ -27547,11 +27584,11 @@
    "address": "4541 Irving St, San Francisco, CA 94122, United States",
    "cid": "-3927093354794387051",
    "city": "San Francisco",
-   "lat": 37.7621329,
+   "lat": 37.7620739,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -122.5067823,
+   "lng": -122.50677789999999,
    "marks": [
     "unverified"
    ],
@@ -34289,11 +34326,11 @@
    "address": "8 Wilson Ave, Brooklyn, NY 11237, United States",
    "cid": "6659405694926998446",
    "city": "New York",
-   "lat": 40.7035659,
+   "lat": 40.713538,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9309763,
+   "lng": -73.9586412,
    "marks": [
     "unverified"
    ],
