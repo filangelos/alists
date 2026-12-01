@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 565,
+   "count": 566,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516958,
-   "lng": -0.12561,
+   "lat": 51.516771,
+   "lng": -0.125615,
    "name": "London"
   },
   {
@@ -136,7 +136,7 @@
    "flag": "🇫🇷",
    "key": "paris",
    "lat": 48.864524,
-   "lng": 2.341434,
+   "lng": 2.340923,
    "name": "Paris"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-11-30T17:01:49Z",
+ "generated": "2026-12-01T23:58:26Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 584,
+   "count": 585,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -1373,12 +1373,12 @@
    "address": "39 William IV St, London WC2N 4DD, United Kingdom",
    "cid": "196478056344732283",
    "city": "London",
-   "lat": 51.5095552,
+   "lat": 51.5095751,
    "lists": [
     "JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug",
     "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
    ],
-   "lng": -0.12639599999999998,
+   "lng": -0.1264035,
    "mid": "/g/11hcz0nxp9",
    "name": "Bancone Covent Garden",
    "note": "",
@@ -2204,12 +2204,12 @@
    "address": "58 Exmouth Market, London EC1R 4QE, United Kingdom",
    "cid": "-3036291902326037979",
    "city": "London",
-   "lat": 51.526149999999994,
+   "lat": 51.5261572,
    "lists": [
     "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.1083966,
+   "lng": -0.10840699999999999,
    "mid": "/g/11yq1m2tl5",
    "name": "Passione Vino Exmouth Market",
    "note": "",
@@ -6002,11 +6002,11 @@
    "address": "28 Cornelia St, New York, NY 10014, United States",
    "cid": "-310645867570696283",
    "city": "New York",
-   "lat": 40.7312011,
+   "lat": 40.731275,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -74.0023412,
+   "lng": -74.0023702,
    "mid": "/g/1tflnbvh",
    "name": "Palma",
    "note": "",
@@ -9929,11 +9929,11 @@
    "address": "Mpampagiwtou, Syros 841 00",
    "cid": "9200264121576967252",
    "city": "Syros",
-   "lat": 37.44693,
+   "lat": 37.4468952,
    "lists": [
     "Q9fheotXUgRPzq0UfLAjDjbkCLiAdA"
    ],
-   "lng": 24.94569,
+   "lng": 24.945716299999997,
    "mid": "/g/1xb0n4jx",
    "name": "Syrou Melathron",
    "note": "",
@@ -11948,11 +11948,11 @@
    "address": "115 Hemingford Rd, London N1 1BZ, United Kingdom",
    "cid": "-8343032354699632845",
    "city": "London",
-   "lat": 51.540929299999995,
+   "lat": 51.5409273,
    "lists": [
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.113698,
+   "lng": -0.11368589999999999,
    "mid": "/g/11qb503z5l",
    "name": "The Tamil Prince",
    "note": "",
@@ -12852,7 +12852,7 @@
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.40690099999999,
+   "lng": -122.4069001,
    "mid": "/m/0zw919m",
    "name": "The Ritz-Carlton, San Francisco",
    "note": "",
@@ -14458,11 +14458,11 @@
    "address": "15-21 Rue de l'École de Médecine, 75006 Paris, France",
    "cid": "-86389898628918603",
    "city": "Paris",
-   "lat": 48.8508156,
+   "lat": 48.850551499999995,
    "lists": [
     "CFoJzsllJTA564TFXO7aP6dfM2PADg"
    ],
-   "lng": 2.3413499,
+   "lng": 2.3403275,
    "mid": "/g/11b6dg6cp6",
    "name": "Sorbonne Université",
    "note": "",
@@ -23685,11 +23685,11 @@
    "address": "Travessera de Gràcia, 441, 08025 Barcelona, Spain",
    "cid": "5333055491066369825",
    "city": "Barcelona",
-   "lat": 41.4116135,
+   "lat": 41.4113208,
    "lists": [
     "xlDpmgCQ5_lBbi8ssDx2jU2o9Ecd0A"
    ],
-   "lng": 2.173002,
+   "lng": 2.1733095,
    "mid": "/g/1tcxltml",
    "name": "Restaurant BelleBuòn",
    "note": "",
@@ -25215,6 +25215,24 @@
    "lng": -0.0888847,
    "mid": "/g/1wv_rpqm",
    "name": "Bank Station",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-01",
+   "address": "2a Chepstow Rd, London W2 5BH, United Kingdom",
+   "cid": "6812575514630795256",
+   "city": "London",
+   "lat": 51.5153174,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1949754,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11p2r9m9md",
+   "name": "Sit With Us",
    "note": "",
    "type": "other"
   },
