@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 566,
+   "count": 567,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516771,
-   "lng": -0.125615,
+   "lat": 51.516584,
+   "lng": -0.12561,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-01T23:58:26Z",
+ "generated": "2026-12-03T05:08:40Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 585,
+   "count": 586,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -1967,12 +1967,12 @@
    "address": "27 Romilly St, London W1D 5AL, United Kingdom",
    "cid": "-4875694628384493466",
    "city": "London",
-   "lat": 51.513019799999995,
+   "lat": 51.513014899999995,
    "lists": [
     "JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug",
     "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
    ],
-   "lng": -0.1307461,
+   "lng": -0.1307413,
    "mid": "/g/11g1cqdlvf",
    "name": "Berenjak Soho",
    "note": "",
@@ -6781,7 +6781,7 @@
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
    "lng": -73.97722689999999,
-   "mid": "/g/11fmb5dzym",
+   "mid": "/m/05c3qzw",
    "name": "Grand Central Terminal",
    "note": "",
    "type": "other"
@@ -25219,6 +25219,24 @@
    "type": "other"
   },
   {
+   "added": "2026-12-03",
+   "address": "4 Tanner St, London SE1 3LD, United Kingdom",
+   "cid": "7864125926424893738",
+   "city": "London",
+   "lat": 51.5003495,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.0812442,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11zfbc4mv4",
+   "name": "Five Feet",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-01",
    "address": "2a Chepstow Rd, London W2 5BH, United Kingdom",
    "cid": "6812575514630795256",
@@ -26093,11 +26111,11 @@
    "address": "Κατάπολα 840 08",
    "cid": "-324874461873675211",
    "city": "Amorgos",
-   "lat": 36.8271326,
+   "lat": 36.827133499999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 25.8630076,
+   "lng": 25.863008299999997,
    "marks": [
     "unverified"
    ],
@@ -29073,11 +29091,11 @@
    "address": "Leof. Al. Papanastasiou 4, Ag. Dimitrios 173 43",
    "cid": "8143521943361617236",
    "city": "Athens",
-   "lat": 37.949865599999995,
+   "lat": 37.9498367,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 23.7376745,
+   "lng": 23.737678,
    "marks": [
     "unverified"
    ],
@@ -30696,11 +30714,11 @@
    "address": "90 Calyer St, Brooklyn, NY 11222, United States",
    "cid": "-3308701091304268468",
    "city": "New York",
-   "lat": 40.7269477,
+   "lat": 40.7268934,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9573774,
+   "lng": -73.9575644,
    "marks": [
     "unverified"
    ],
