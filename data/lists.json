@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-03T05:08:40Z",
+ "generated": "2026-12-04T06:01:28Z",
  "lists": [
   {
    "count": 83,
@@ -4097,12 +4097,12 @@
    "address": "16 Essex Rd, London N1 8AA, United Kingdom",
    "cid": "515504801004057583",
    "city": "London",
-   "lat": 51.536529699999996,
+   "lat": 51.536526599999995,
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.10137499999999999,
+   "lng": -0.10137059999999999,
    "mid": "/g/11qh96k_tt",
    "name": "Jolene Colebrooke Row",
    "note": "",
@@ -6282,8 +6282,9 @@
    "type": "sights"
   },
   {
+   "added": "2026-12-04",
    "address": "7th avenue and, W 31st St, New York, United States",
-   "cid": "-7739348399445480278",
+   "cid": "8742966846035951290",
    "city": "New York",
    "lat": 40.7502013,
    "lists": [
@@ -33018,7 +33019,7 @@
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.2036142,
+   "lng": -0.2036141,
    "marks": [
     "unverified"
    ],
