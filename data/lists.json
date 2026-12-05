@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 567,
+   "count": 568,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516584,
-   "lng": -0.12561,
+   "lat": 51.516771,
+   "lng": -0.125555,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-04T06:01:28Z",
+ "generated": "2026-12-05T14:27:59Z",
  "lists": [
   {
    "count": 83,
@@ -408,7 +408,7 @@
    "url": "https://www.google.com/maps/placelists/list/JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug"
   },
   {
-   "count": 41,
+   "count": 42,
    "description": "",
    "emoji": "🍷",
    "id": "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ",
@@ -2139,6 +2139,21 @@
    "name": "Kuzina",
    "note": "",
    "type": "food"
+  },
+  {
+   "added": "2026-12-05",
+   "address": "56 W Smithfield, London EC1A 9DS, United Kingdom",
+   "cid": "5434309946837223919",
+   "city": "London",
+   "lat": 51.5184946,
+   "lists": [
+    "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ"
+   ],
+   "lng": -0.1001236,
+   "mid": "/g/11tcb23tr7",
+   "name": "56 Wine Bar and Shop",
+   "note": "",
+   "type": "drinks"
   },
   {
    "added": "2026-11-12",
@@ -6777,11 +6792,11 @@
    "address": "89 E 42nd St, New York, NY 10017, United States",
    "cid": "7447448113433013849",
    "city": "New York",
-   "lat": 40.752714,
+   "lat": 40.7527986,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.97722689999999,
+   "lng": -73.9786961,
    "mid": "/m/05c3qzw",
    "name": "Grand Central Terminal",
    "note": "",
@@ -9179,12 +9194,12 @@
    "address": "7-11 Cavendish Pl, London W1G 0QD, United Kingdom",
    "cid": "6413044158276329641",
    "city": "London",
-   "lat": 51.5171631,
+   "lat": 51.5171845,
    "lists": [
     "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
     "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
    ],
-   "lng": -0.1435283,
+   "lng": -0.1435377,
    "mid": "/g/11y7b3_v_m",
    "name": "Abuelo",
    "note": "",
@@ -11589,12 +11604,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.7461852,
+   "lat": 51.746184899999996,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2565145,
+   "lng": -1.2564486,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -27531,11 +27546,11 @@
    "address": "Themistokleous 42, Athina 106 78",
    "cid": "5630278983732018632",
    "city": "Athens",
-   "lat": 37.985071,
+   "lat": 37.9850557,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 23.7324687,
+   "lng": 23.7325095,
    "marks": [
     "unverified"
    ],
@@ -27585,7 +27600,7 @@
    "address": "31 Kensington Park Rd, London W11 2EU, United Kingdom",
    "cid": "1320411615308038948",
    "city": "London",
-   "lat": 51.515417,
+   "lat": 51.5154169,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
@@ -29110,11 +29125,11 @@
    "address": "Leof. Agiou Dimitriou 33, Ag. Dimitrios 173 43",
    "cid": "-7149175392539792271",
    "city": "Athens",
-   "lat": 37.946813899999995,
+   "lat": 37.946793,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 23.736016499999998,
+   "lng": 23.736066899999997,
    "marks": [
     "unverified"
    ],
@@ -35338,11 +35353,11 @@
    "address": "Αντίπαρος 840 07",
    "cid": "3503672204140053357",
    "city": "Antiparos",
-   "lat": 37.040100699999996,
+   "lat": 37.0400815,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 25.078660499999998,
+   "lng": 25.078505399999997,
    "marks": [
     "unverified"
    ],
