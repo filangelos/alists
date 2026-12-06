@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 568,
+   "count": 572,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516771,
-   "lng": -0.125555,
+   "lat": 51.517018,
+   "lng": -0.125335,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-05T14:27:59Z",
+ "generated": "2026-12-06T14:29:46Z",
  "lists": [
   {
    "count": 83,
@@ -408,7 +408,7 @@
    "url": "https://www.google.com/maps/placelists/list/JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug"
   },
   {
-   "count": 42,
+   "count": 43,
    "description": "",
    "emoji": "🍷",
    "id": "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ",
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 46,
+   "count": 47,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 586,
+   "count": 588,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -2139,6 +2139,21 @@
    "name": "Kuzina",
    "note": "",
    "type": "food"
+  },
+  {
+   "added": "2026-12-06",
+   "address": "193 Hackney Rd, London E2 8JL, United Kingdom",
+   "cid": "5632325467396415257",
+   "city": "London",
+   "lat": 51.531048299999995,
+   "lists": [
+    "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ"
+   ],
+   "lng": -0.07212729999999999,
+   "mid": "/g/12hldggyf",
+   "name": "Sager + Wilde",
+   "note": "",
+   "type": "drinks"
   },
   {
    "added": "2026-12-05",
@@ -3533,6 +3548,21 @@
    "name": "Stavros Niarchos Foundation Cultural Center",
    "note": "",
    "type": "other"
+  },
+  {
+   "added": "2026-12-06",
+   "address": "One and a Half, Ardleigh Rd, London N1 4HS, United Kingdom",
+   "cid": "-1125497183960008475",
+   "city": "London",
+   "lat": 51.5433044,
+   "lists": [
+    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
+   ],
+   "lng": -0.0820057,
+   "mid": "/g/11wq0rsk37",
+   "name": "Leigh's",
+   "note": "",
+   "type": "bakery"
   },
   {
    "address": "55 Neil Rd, Singapore 088892",
@@ -25235,6 +25265,60 @@
    "type": "other"
   },
   {
+   "added": "2026-12-06",
+   "address": "322 Andrews Rd, London E8 4RP, United Kingdom",
+   "cid": "4250582062794412619",
+   "city": "London",
+   "lat": 51.5346048,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.0577723,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11sckjr3n7",
+   "name": "FORNO",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-06",
+   "address": "190A New N Rd, London N1 7BS, United Kingdom",
+   "cid": "293392423134024414",
+   "city": "London",
+   "lat": 51.537534699999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.09116289999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11zfk2nrg1",
+   "name": "Clementine",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-06",
+   "address": "13 Bridle Ln, London W1F 9BT, United Kingdom",
+   "cid": "4921778433363465557",
+   "city": "London",
+   "lat": 51.511900399999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.136291,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11p2sv7hn9",
+   "name": "FORNO - soho",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-03",
    "address": "4 Tanner St, London SE1 3LD, United Kingdom",
    "cid": "7864125926424893738",
@@ -25249,24 +25333,6 @@
    ],
    "mid": "/g/11zfbc4mv4",
    "name": "Five Feet",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-12-01",
-   "address": "2a Chepstow Rd, London W2 5BH, United Kingdom",
-   "cid": "6812575514630795256",
-   "city": "London",
-   "lat": 51.5153174,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1949754,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11p2r9m9md",
-   "name": "Sit With Us",
    "note": "",
    "type": "other"
   },
@@ -27636,11 +27702,11 @@
    "address": "4541 Irving St, San Francisco, CA 94122, United States",
    "cid": "-3927093354794387051",
    "city": "San Francisco",
-   "lat": 37.7620739,
+   "lat": 37.7621329,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -122.50677789999999,
+   "lng": -122.5067823,
    "marks": [
     "unverified"
    ],
@@ -30730,11 +30796,11 @@
    "address": "90 Calyer St, Brooklyn, NY 11222, United States",
    "cid": "-3308701091304268468",
    "city": "New York",
-   "lat": 40.7268934,
+   "lat": 40.726895299999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9575644,
+   "lng": -73.9575411,
    "marks": [
     "unverified"
    ],
@@ -31450,11 +31516,11 @@
    "address": "19 Kenmare St, New York, NY 10012, United States",
    "cid": "-4422994216344481853",
    "city": "New York",
-   "lat": 40.7206739,
+   "lat": 40.7206633,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9947071,
+   "lng": -73.9946994,
    "marks": [
     "unverified"
    ],
