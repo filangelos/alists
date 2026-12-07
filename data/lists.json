@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 572,
+   "count": 573,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.517018,
-   "lng": -0.125335,
+   "lat": 51.516958,
+   "lng": -0.125147,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-06T14:29:46Z",
+ "generated": "2026-12-07T17:08:59Z",
  "lists": [
   {
    "count": 83,
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 47,
+   "count": 46,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -444,7 +444,7 @@
    "url": "https://www.google.com/maps/placelists/list/sPUdVz7_eocH35PXclW6pjLN5kzdMw"
   },
   {
-   "count": 55,
+   "count": 54,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
@@ -561,7 +561,7 @@
    "url": "https://www.google.com/maps/placelists/list/3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
   },
   {
-   "count": 28,
+   "count": 27,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 588,
+   "count": 592,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -3979,20 +3979,6 @@
    "type": "bakery"
   },
   {
-   "address": "28, Brunswick Centre, London WC1N 1AE, United Kingdom",
-   "cid": "1064836999574703597",
-   "city": "London",
-   "lat": 51.5243543,
-   "lists": [
-    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
-   ],
-   "lng": -0.12392579999999999,
-   "mid": "/g/11wqdqvdhd",
-   "name": "Fatty Cat Bakery",
-   "note": "",
-   "type": "bakery"
-  },
-  {
    "address": "Alte Schönhauser Str. 4, 10119 Berlin, Germany",
    "cid": "81937325099938836",
    "city": "Berlin",
@@ -4994,20 +4980,6 @@
    "lng": -0.1248011,
    "mid": "/g/11xmbvxpfj",
    "name": "Crust Bros Pizza Covent Garden",
-   "note": "",
-   "type": "food"
-  },
-  {
-   "address": "10 Charlotte Pl, London W1T 1SH, United Kingdom",
-   "cid": "-2864107073170972737",
-   "city": "London",
-   "lat": 51.5188505,
-   "lists": [
-    "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
-   ],
-   "lng": -0.135818,
-   "mid": "/g/11shrtrr5c",
-   "name": "Via Emilia by Food Roots - FITZROVIA",
    "note": "",
    "type": "food"
   },
@@ -9989,11 +9961,11 @@
    "address": "Ladopoulou 10, Ermoupoli 841 00",
    "cid": "-4789049076295713888",
    "city": "Syros",
-   "lat": 37.446306199999995,
+   "lat": 37.4463078,
    "lists": [
     "Q9fheotXUgRPzq0UfLAjDjbkCLiAdA"
    ],
-   "lng": 24.9450057,
+   "lng": 24.945003999999997,
    "mid": null,
    "name": "Church of Saint Nicholas",
    "note": "",
@@ -12227,20 +12199,6 @@
    "lng": -0.109083,
    "mid": "/g/1tcydz13",
    "name": "Morito",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "address": "29 Rathbone Pl, London W1T 1JG, United Kingdom",
-   "cid": "-8940985236357070362",
-   "city": "London",
-   "lat": 51.517819599999996,
-   "lists": [
-    "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
-   ],
-   "lng": -0.1344784,
-   "mid": "/g/11hbgf34f7",
-   "name": "Italian Bear Chocolate - Fitzrovia",
    "note": "",
    "type": "other"
   },
@@ -20584,7 +20542,7 @@
    "lists": [
     "VTUDJsQO-Yxuh2n_RoPHS4SWvYs-IA"
    ],
-   "lng": -123.1102818,
+   "lng": -123.11028169999999,
    "mid": "/g/11c1xdsr7z",
    "name": "Nemesis Coffee Gastown",
    "note": "",
@@ -25265,6 +25223,96 @@
    "type": "other"
   },
   {
+   "added": "2026-12-07",
+   "address": "278 Poyser St, Cambridge Heath, London E2 9RF, United Kingdom",
+   "cid": "4410776098702253058",
+   "city": "London",
+   "lat": 51.5305403,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.057053799999999995,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11nhfrb3z_",
+   "name": "Burnt Arches",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-07",
+   "address": "1 Geffrye St, London E2 8JH, United Kingdom",
+   "cid": "6884698913640366867",
+   "city": "London",
+   "lat": 51.5307533,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.07596019999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11zg1t32d6",
+   "name": "Cremer",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-07",
+   "address": "Ground Floor, 109-125 Knightsbridge, London SW1X 7RJ, United Kingdom",
+   "cid": "-6063913487312805333",
+   "city": "London",
+   "lat": 51.5015131,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.15973479999999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11ypptrdql",
+   "name": "KURO COFFEE - HARVEY NICHOLS",
+   "note": "",
+   "type": "coffee"
+  },
+  {
+   "added": "2026-12-07",
+   "address": "22 Leinster Terrace, London W2 3ET, United Kingdom",
+   "cid": "-6968355834159166348",
+   "city": "London",
+   "lat": 51.5115372,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1831688,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11vrv_fqw4",
+   "name": "Foreign Exchange News",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-07",
+   "address": "100 Museum St, London WC1A 1PB, United Kingdom",
+   "cid": "-5430232581473455322",
+   "city": "London",
+   "lat": 51.5168719,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.12426469999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11c6cc1fc5",
+   "name": "The Post Building",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-06",
    "address": "322 Andrews Rd, London E8 4RP, United Kingdom",
    "cid": "4250582062794412619",
@@ -29868,24 +29916,6 @@
    ],
    "mid": "/g/11nn1x0mxj",
    "name": "Ave Mario",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "75 Dean St, London W1D 3PU, United Kingdom",
-   "cid": "5606698313876022866",
-   "city": "London",
-   "lat": 51.513815699999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1330786,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11mrbwcltb",
-   "name": "ada",
    "note": "",
    "type": "other"
   },
@@ -34768,11 +34798,11 @@
    "address": "15 Avenue A, New York, NY 10009, United States",
    "cid": "-3977821698775707178",
    "city": "New York",
-   "lat": 40.722786,
+   "lat": 40.722790499999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9862345,
+   "lng": -73.98624509999999,
    "marks": [
     "unverified"
    ],
