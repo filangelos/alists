@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 573,
+   "count": 572,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516958,
-   "lng": -0.125147,
+   "lat": 51.516915,
+   "lng": -0.125207,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-07T17:08:59Z",
+ "generated": "2026-12-08T16:49:32Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 592,
+   "count": 591,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -1373,12 +1373,12 @@
    "address": "39 William IV St, London WC2N 4DD, United Kingdom",
    "cid": "196478056344732283",
    "city": "London",
-   "lat": 51.5095751,
+   "lat": 51.5095594,
    "lists": [
     "JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug",
     "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
    ],
-   "lng": -0.1264035,
+   "lng": -0.1263976,
    "mid": "/g/11hcz0nxp9",
    "name": "Bancone Covent Garden",
    "note": "",
@@ -4396,12 +4396,12 @@
    "address": "97 1st Ave, New York, NY 10003, United States",
    "cid": "8416865333068060022",
    "city": "New York",
-   "lat": 40.726419799999995,
+   "lat": 40.7263545,
    "lists": [
     "sPUdVz7_eocH35PXclW6pjLN5kzdMw",
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9864424,
+   "lng": -73.9864456,
    "mid": "/g/11vpv2gknr",
    "name": "schmuck.",
    "note": "",
@@ -9196,12 +9196,12 @@
    "address": "7-11 Cavendish Pl, London W1G 0QD, United Kingdom",
    "cid": "6413044158276329641",
    "city": "London",
-   "lat": 51.5171845,
+   "lat": 51.5171803,
    "lists": [
     "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
     "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
    ],
-   "lng": -0.1435377,
+   "lng": -0.143583,
    "mid": "/g/11y7b3_v_m",
    "name": "Abuelo",
    "note": "",
@@ -12856,7 +12856,7 @@
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.4069001,
+   "lng": -122.40690099999999,
    "mid": "/m/0zw919m",
    "name": "The Ritz-Carlton, San Francisco",
    "note": "",
@@ -13412,11 +13412,11 @@
    "address": "Smallegade 2b, 2000 Frederiksberg, Denmark",
    "cid": "1978423125935738699",
    "city": "Copenhagen",
-   "lat": 55.6786507,
+   "lat": 55.6786465,
    "lists": [
     "PoN5ekWNL_fAx8qNVIEkj3Zs8bB28A"
    ],
-   "lng": 12.5325276,
+   "lng": 12.532525399999999,
    "mid": "/g/11gckn9ndc",
    "name": "The Old Irish Pub",
    "note": "",
@@ -25803,11 +25803,11 @@
    "address": "Ground Floor Retail, 24 Battersea Park Rd, London SW11 4HY, United Kingdom",
    "cid": "2460306280967071704",
    "city": "London",
-   "lat": 51.476376599999995,
+   "lat": 51.4763807,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1487172,
+   "lng": -0.1487075,
    "marks": [
     "unverified"
    ],
@@ -25997,24 +25997,6 @@
    "name": "One&Only Kéa Island",
    "note": "",
    "type": "outdoors"
-  },
-  {
-   "added": "2026-09-10",
-   "address": "149 Roman Way, London N7 8XH, United Kingdom",
-   "cid": "2407697677998988610",
-   "city": "London",
-   "lat": 51.543387599999996,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1146666,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11nhzwy75t",
-   "name": "Sarnie Social",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-09-06",
@@ -28570,11 +28552,11 @@
    "address": "224 Rye Ln, London SE15 4NL, United Kingdom",
    "cid": "6512480619407901078",
    "city": "London",
-   "lat": 51.466349,
+   "lat": 51.4663567,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.066208,
+   "lng": -0.0662381,
    "marks": [
     "unverified"
    ],
@@ -28696,11 +28678,11 @@
    "address": "23 Goodge St, London W1T 2PL, United Kingdom",
    "cid": "8409564350585859969",
    "city": "London",
-   "lat": 51.519655699999994,
+   "lat": 51.5196233,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1347431,
+   "lng": -0.1347131,
    "marks": [
     "unverified"
    ],
