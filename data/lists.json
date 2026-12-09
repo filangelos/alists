@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-08T16:49:32Z",
+ "generated": "2026-12-09T19:03:01Z",
  "lists": [
   {
    "count": 83,
@@ -2704,11 +2704,11 @@
    "address": "68 Dalston Ln, London E8 3AH, United Kingdom",
    "cid": "-8983905511030877807",
    "city": "London",
-   "lat": 51.5461378,
+   "lat": 51.5461375,
    "lists": [
     "TWy8hiSD7wRbfsOk8QNjo__Sv53QoQ"
    ],
-   "lng": -0.07074989999999999,
+   "lng": -0.0707508,
    "mid": "/g/11f2wpzx2t",
    "name": "Little Duck The Picklery",
    "note": "",
@@ -4159,11 +4159,11 @@
    "address": "20 Upland Rd, London SE22 9EF, United Kingdom",
    "cid": "-4596790897632765013",
    "city": "London",
-   "lat": 51.457185599999995,
+   "lat": 51.4571969,
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
    ],
-   "lng": -0.0691932,
+   "lng": -0.0691924,
    "mid": "/g/11trgx6q_d",
    "name": "Eric’s",
    "note": "",
@@ -4191,7 +4191,7 @@
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
    ],
-   "lng": -0.1297709,
+   "lng": -0.1297707,
    "mid": "/g/11vf8k5x8b",
    "name": "Tarn Bakery",
    "note": "",
@@ -4602,12 +4602,12 @@
    "address": "30 Stephen Street Lower, Dublin 2, D02 XY61, Ireland",
    "cid": "2520003963884667220",
    "city": "Dublin",
-   "lat": 53.341236699999996,
+   "lat": 53.3411459,
    "lists": [
     "sPUdVz7_eocH35PXclW6pjLN5kzdMw",
     "-WMHW614qSRjA_RMufx2qkSQhM1L9Q"
    ],
-   "lng": -6.2642422,
+   "lng": -6.2643543,
    "mid": "/g/11y45wz13l",
    "name": "Caribou",
    "note": "",
@@ -11966,11 +11966,11 @@
    "address": "115 Hemingford Rd, London N1 1BZ, United Kingdom",
    "cid": "-8343032354699632845",
    "city": "London",
-   "lat": 51.5409273,
+   "lat": 51.540929299999995,
    "lists": [
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.11368589999999999,
+   "lng": -0.113698,
    "mid": "/g/11qb503z5l",
    "name": "The Tamil Prince",
    "note": "",
@@ -12908,11 +12908,11 @@
    "address": "151 3rd St, San Francisco, CA 94103, United States",
    "cid": "-4000145499096786435",
    "city": "San Francisco",
-   "lat": 37.7857324,
+   "lat": 37.7856634,
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.4010332,
+   "lng": -122.4011185,
    "mid": "/m/012_1t",
    "name": "San Francisco Museum of Modern Art",
    "note": "",
@@ -24638,11 +24638,11 @@
    "address": "Oakeshott Ave, London N6 6EP, United Kingdom",
    "cid": "-7963036478881280271",
    "city": "London",
-   "lat": 51.565770799999996,
+   "lat": 51.565773,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.1473166,
+   "lng": -0.1473176,
    "mid": "/m/034t3f",
    "name": "Holly Lodge Estate",
    "note": "",
@@ -25749,11 +25749,11 @@
    "address": "Αμασείας 6 &, Pratinou 53, Athina 116 34",
    "cid": "6117504898001416746",
    "city": "Athens",
-   "lat": 37.9711986,
+   "lat": 37.9712015,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 23.7482537,
+   "lng": 23.7482233,
    "marks": [
     "unverified"
    ],
@@ -27317,11 +27317,11 @@
    "address": "26 Rivington St, London EC2A 3DU, United Kingdom",
    "cid": "-4075107508058734554",
    "city": "London",
-   "lat": 51.5260439,
+   "lat": 51.5260155,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0820977,
+   "lng": -0.0820997,
    "marks": [
     "unverified"
    ],
@@ -30140,11 +30140,11 @@
    "address": "207 Belsize Rd, London NW6 4AA, United Kingdom",
    "cid": "-7457681840662864675",
    "city": "London",
-   "lat": 51.538430299999995,
+   "lat": 51.538398699999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1905752,
+   "lng": -0.19054179999999998,
    "marks": [
     "unverified"
    ],
@@ -30338,11 +30338,11 @@
    "address": "Arch 151 Tilbury Rd, London E10 6RE, United Kingdom",
    "cid": "-7147580270950109940",
    "city": "London",
-   "lat": 51.570113899999996,
+   "lat": 51.5701719,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0086474,
+   "lng": -0.0086544,
    "marks": [
     "unverified"
    ],
@@ -31438,11 +31438,11 @@
    "address": "139 E 12th St, New York, NY 10003, United States",
    "cid": "-8607170501601655926",
    "city": "New York",
-   "lat": 40.7321753,
+   "lat": 40.7321763,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.98831009999999,
+   "lng": -73.9882775,
    "marks": [
     "unverified"
    ],
@@ -33112,7 +33112,7 @@
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.2036141,
+   "lng": -0.2036142,
    "marks": [
     "unverified"
    ],
