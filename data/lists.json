@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 572,
+   "count": 571,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516915,
-   "lng": -0.125207,
+   "lat": 51.516872,
+   "lng": -0.125267,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-09T19:03:01Z",
+ "generated": "2026-12-10T20:58:31Z",
  "lists": [
   {
    "count": 83,
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 46,
+   "count": 47,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -498,7 +498,7 @@
    "url": "https://www.google.com/maps/placelists/list/Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q"
   },
   {
-   "count": 94,
+   "count": 95,
    "description": "",
    "emoji": "☕️",
    "id": "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
@@ -561,7 +561,7 @@
    "url": "https://www.google.com/maps/placelists/list/3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
   },
   {
-   "count": 27,
+   "count": 28,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 591,
+   "count": 589,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -3548,6 +3548,23 @@
    "name": "Stavros Niarchos Foundation Cultural Center",
    "note": "",
    "type": "other"
+  },
+  {
+   "added": "2026-12-07",
+   "address": "1 Geffrye St, London E2 8JH, United Kingdom",
+   "cid": "6884698913640366867",
+   "city": "London",
+   "lat": 51.5307533,
+   "lists": [
+    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
+    "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
+    "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
+   ],
+   "lng": -0.07596019999999999,
+   "mid": "/g/11zg1t32d6",
+   "name": "Cremer",
+   "note": "",
+   "type": "coffee"
   },
   {
    "added": "2026-12-06",
@@ -6303,11 +6320,11 @@
    "address": "7th avenue and, W 31st St, New York, United States",
    "cid": "8742966846035951290",
    "city": "New York",
-   "lat": 40.7502013,
+   "lat": 40.750568,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9931036,
+   "lng": -73.99351899999999,
    "mid": "/g/11zgmdx3n1",
    "name": "Penn Station",
    "note": "",
@@ -11606,12 +11623,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.746184899999996,
+   "lat": 51.7461852,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2564486,
+   "lng": -1.2565145,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -24610,11 +24627,11 @@
    "address": "47 Frith St, London W1D 4HT, United Kingdom",
    "cid": "5158198841314979984",
    "city": "London",
-   "lat": 51.513476,
+   "lat": 51.5134706,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.13152809999999998,
+   "lng": -0.13153499999999999,
    "mid": "/m/02p7zq6",
    "name": "Ronnie Scott's",
    "note": "",
@@ -25242,24 +25259,6 @@
   },
   {
    "added": "2026-12-07",
-   "address": "1 Geffrye St, London E2 8JH, United Kingdom",
-   "cid": "6884698913640366867",
-   "city": "London",
-   "lat": 51.5307533,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.07596019999999999,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11zg1t32d6",
-   "name": "Cremer",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-12-07",
    "address": "Ground Floor, 109-125 Knightsbridge, London SW1X 7RJ, United Kingdom",
    "cid": "-6063913487312805333",
    "city": "London",
@@ -25327,24 +25326,6 @@
    ],
    "mid": "/g/11sckjr3n7",
    "name": "FORNO",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-12-06",
-   "address": "190A New N Rd, London N1 7BS, United Kingdom",
-   "cid": "293392423134024414",
-   "city": "London",
-   "lat": 51.537534699999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.09116289999999999,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11zfk2nrg1",
-   "name": "Clementine",
    "note": "",
    "type": "other"
   },
@@ -30068,11 +30049,11 @@
    "address": "247 Liverpool Rd, London N1 1LX, United Kingdom",
    "cid": "-19406959983539882",
    "city": "London",
-   "lat": 51.5400219,
+   "lat": 51.5400208,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1065497,
+   "lng": -0.10654269999999999,
    "marks": [
     "unverified"
    ],
