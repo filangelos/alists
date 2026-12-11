@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-10T20:58:31Z",
+ "generated": "2026-12-11T22:03:13Z",
  "lists": [
   {
    "count": 83,
@@ -10208,11 +10208,11 @@
    "address": "Andrea Papandreou 44, Chalandri 152 32",
    "cid": "2317615190766112791",
    "city": "Athens",
-   "lat": 38.0195413,
+   "lat": 38.019645499999996,
    "lists": [
     "z68j_oiET_7aWDaDt7LpUvCnMEdN0g"
    ],
-   "lng": 23.7974915,
+   "lng": 23.7973178,
    "mid": "/g/12hll3sbn",
    "name": "Solo Gelato Chalandri",
    "note": "",
@@ -24627,11 +24627,11 @@
    "address": "47 Frith St, London W1D 4HT, United Kingdom",
    "cid": "5158198841314979984",
    "city": "London",
-   "lat": 51.5134706,
+   "lat": 51.5134797,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.13153499999999999,
+   "lng": -0.13152329999999998,
    "mid": "/m/02p7zq6",
    "name": "Ronnie Scott's",
    "note": "",
@@ -27677,7 +27677,7 @@
    "address": "31 Kensington Park Rd, London W11 2EU, United Kingdom",
    "cid": "1320411615308038948",
    "city": "London",
-   "lat": 51.5154169,
+   "lat": 51.515417,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
@@ -30753,11 +30753,11 @@
    "address": "47 Java St, Brooklyn, NY 11222, United States",
    "cid": "8746778114406004288",
    "city": "New York",
-   "lat": 40.7312836,
+   "lat": 40.731325999999996,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.95936739999999,
+   "lng": -73.9593539,
    "marks": [
     "unverified"
    ],
