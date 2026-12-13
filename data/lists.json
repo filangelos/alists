@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 571,
+   "count": 572,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516872,
-   "lng": -0.125267,
+   "lat": 51.516728,
+   "lng": -0.125335,
    "name": "London"
   },
   {
@@ -199,8 +199,8 @@
    "count": 40,
    "flag": "🇮🇩",
    "key": "bali",
-   "lat": -8.515591,
-   "lng": 115.260674,
+   "lat": -8.515584,
+   "lng": 115.260675,
    "name": "Bali"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-12T20:50:10Z",
+ "generated": "2026-12-13T20:01:07Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 589,
+   "count": 590,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -6656,11 +6656,11 @@
    "address": "",
    "cid": "-8579390070553216843",
    "city": "New York",
-   "lat": 40.7794302,
+   "lat": 40.7794375,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9690677,
+   "lng": -73.96906249999999,
    "mid": null,
    "name": "Belvedere Castle",
    "note": "",
@@ -10251,12 +10251,12 @@
    "address": "6 Bene't St, Cambridge CB2 3QN, United Kingdom",
    "cid": "-7601631483800629955",
    "city": "Cambridge",
-   "lat": 52.204026899999995,
+   "lat": 52.2040137,
    "lists": [
     "z68j_oiET_7aWDaDt7LpUvCnMEdN0g",
     "1bKFUJWbdDcpXVzJPhpK3ozrxDN9VA"
    ],
-   "lng": 0.1182207,
+   "lng": 0.1182285,
    "mid": "/g/11c2pytph2",
    "name": "Jack's Gelato",
    "note": "",
@@ -11623,12 +11623,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.7461852,
+   "lat": 51.746184899999996,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2565145,
+   "lng": -1.2564486,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -15403,11 +15403,11 @@
    "address": "Jl. Monkey Forest No.67, Ubud, Kecamatan Ubud, Kabupaten Gianyar, Bali 80571, Indonesia",
    "cid": "2645255445660932947",
    "city": "Bali",
-   "lat": -8.5130447,
+   "lat": -8.5130312,
    "lists": [
     "H18AnNN10_UIr-GW6WLAVRx4GYoiSA"
    ],
-   "lng": 115.2607184,
+   "lng": 115.2607201,
    "mid": "/g/11swn3mc7k",
    "name": "Donna",
    "note": "",
@@ -20559,7 +20559,7 @@
    "lists": [
     "VTUDJsQO-Yxuh2n_RoPHS4SWvYs-IA"
    ],
-   "lng": -123.11028169999999,
+   "lng": -123.1102818,
    "mid": "/g/11c1xdsr7z",
    "name": "Nemesis Coffee Gastown",
    "note": "",
@@ -25240,6 +25240,24 @@
    "type": "other"
   },
   {
+   "added": "2026-12-13",
+   "address": "52-53 Margaret St, London W1W 8SQ, United Kingdom",
+   "cid": "1324758498356701858",
+   "city": "London",
+   "lat": 51.516482599999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1414829,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11x0h376r5",
+   "name": "Fred Bakery Oxford Circus",
+   "note": "",
+   "type": "bakery"
+  },
+  {
    "added": "2026-12-07",
    "address": "278 Poyser St, Cambridge Heath, London E2 9RF, United Kingdom",
    "cid": "4410776098702253058",
@@ -25784,11 +25802,11 @@
    "address": "Ground Floor Retail, 24 Battersea Park Rd, London SW11 4HY, United Kingdom",
    "cid": "2460306280967071704",
    "city": "London",
-   "lat": 51.4763807,
+   "lat": 51.476376599999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1487075,
+   "lng": -0.1487172,
    "marks": [
     "unverified"
    ],
@@ -28533,11 +28551,11 @@
    "address": "224 Rye Ln, London SE15 4NL, United Kingdom",
    "cid": "6512480619407901078",
    "city": "London",
-   "lat": 51.4663567,
+   "lat": 51.466349,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0662381,
+   "lng": -0.06620809999999999,
    "marks": [
     "unverified"
    ],
@@ -30049,11 +30067,11 @@
    "address": "247 Liverpool Rd, London N1 1LX, United Kingdom",
    "cid": "-19406959983539882",
    "city": "London",
-   "lat": 51.5400208,
+   "lat": 51.5400219,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.10654269999999999,
+   "lng": -0.1065497,
    "marks": [
     "unverified"
    ],
