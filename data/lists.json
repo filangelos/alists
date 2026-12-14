@@ -375,7 +375,7 @@
    "count": 8,
    "flag": "🇺🇸",
    "key": "newhaven",
-   "lat": 41.305424,
+   "lat": 41.305423,
    "lng": -72.924271,
    "name": "New Haven"
   },
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-13T20:01:07Z",
+ "generated": "2026-12-14T22:49:58Z",
  "lists": [
   {
    "count": 83,
@@ -1226,11 +1226,11 @@
    "address": "",
    "cid": "-6971146171221080216",
    "city": "Athens",
-   "lat": 38.0355339,
+   "lat": 38.035536799999996,
    "lists": [
     "JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug"
    ],
-   "lng": 23.8268462,
+   "lng": 23.8268475,
    "mid": null,
    "name": "The Handmade souvlaki Ascension",
    "note": "",
@@ -3630,11 +3630,11 @@
    "address": "332 Portobello Rd, London W10 5SA, United Kingdom",
    "cid": "-1798455929495926395",
    "city": "London",
-   "lat": 51.5216871,
+   "lat": 51.521682999999996,
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
    ],
-   "lng": -0.21048019999999998,
+   "lng": -0.2104867,
    "mid": "/g/11nsb60xsm",
    "name": "Layla Bakery",
    "note": "",
@@ -5652,11 +5652,11 @@
    "address": "252 W 45th St, New York, NY 10036, United States",
    "cid": "-1152367464468590160",
    "city": "New York",
-   "lat": 40.7588483,
+   "lat": 40.7588465,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9878888,
+   "lng": -73.9878897,
    "mid": "/m/0c07nq",
    "name": "Golden Theatre",
    "note": "",
@@ -9978,11 +9978,11 @@
    "address": "Ladopoulou 10, Ermoupoli 841 00",
    "cid": "-4789049076295713888",
    "city": "Syros",
-   "lat": 37.4463078,
+   "lat": 37.446306199999995,
    "lists": [
     "Q9fheotXUgRPzq0UfLAjDjbkCLiAdA"
    ],
-   "lng": 24.945003999999997,
+   "lng": 24.9450057,
    "mid": null,
    "name": "Church of Saint Nicholas",
    "note": "",
@@ -11827,11 +11827,11 @@
    "address": "18 Exmouth Market, London EC1R 4QE, United Kingdom",
    "cid": "1852168223304102791",
    "city": "London",
-   "lat": 51.5254511,
+   "lat": 51.525470299999995,
    "lists": [
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.1096484,
+   "lng": -0.10978239999999999,
    "mid": "/g/11z21zyfxl",
    "name": "Anti-Social Exmouth",
    "note": "",
@@ -12971,7 +12971,7 @@
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.40845139999999,
+   "lng": -122.40845119999999,
    "mid": "/m/09vwwy6",
    "name": "Sightglass Coffee",
    "note": "",
@@ -24627,11 +24627,11 @@
    "address": "47 Frith St, London W1D 4HT, United Kingdom",
    "cid": "5158198841314979984",
    "city": "London",
-   "lat": 51.5134797,
+   "lat": 51.5134785,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.13152329999999998,
+   "lng": -0.1315249,
    "mid": "/m/02p7zq6",
    "name": "Ronnie Scott's",
    "note": "",
@@ -25550,11 +25550,11 @@
    "address": "237 Wooster St, New Haven, CT 06511, United States",
    "cid": "-1324000422501908361",
    "city": "New Haven",
-   "lat": 41.3030318,
+   "lat": 41.3030289,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -72.9200707,
+   "lng": -72.9200716,
    "marks": [
     "unverified"
    ],
@@ -27025,11 +27025,11 @@
    "address": "298A Fulham Rd., London SW10 9EP, United Kingdom",
    "cid": "-8546802469477208690",
    "city": "London",
-   "lat": 51.4833352,
+   "lat": 51.4833356,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1856748,
+   "lng": -0.18567519999999998,
    "marks": [
     "unverified"
    ],
@@ -27316,11 +27316,11 @@
    "address": "26 Rivington St, London EC2A 3DU, United Kingdom",
    "cid": "-4075107508058734554",
    "city": "London",
-   "lat": 51.5260155,
+   "lat": 51.5260439,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0820997,
+   "lng": -0.0820977,
    "marks": [
     "unverified"
    ],
@@ -27786,11 +27786,11 @@
    "address": "Av. Diagonal, 335, Eixample, 08037 Barcelona, Spain",
    "cid": "5997723860026955486",
    "city": "Barcelona",
-   "lat": 41.398349599999996,
+   "lat": 41.3983432,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 2.1681076,
+   "lng": 2.1681162,
    "marks": [
     "unverified"
    ],
@@ -28677,11 +28677,11 @@
    "address": "23 Goodge St, London W1T 2PL, United Kingdom",
    "cid": "8409564350585859969",
    "city": "London",
-   "lat": 51.5196233,
+   "lat": 51.5196556,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.1347131,
+   "lng": -0.1347432,
    "marks": [
     "unverified"
    ],
