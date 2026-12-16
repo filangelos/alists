@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 572,
+   "count": 574,
    "flag": "🇬🇧",
    "key": "london",
    "lat": 51.516728,
-   "lng": -0.125335,
+   "lng": -0.125258,
    "name": "London"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-14T22:49:58Z",
+ "generated": "2026-12-16T01:18:52Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 590,
+   "count": 592,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -4145,12 +4145,12 @@
    "address": "16 Essex Rd, London N1 8AA, United Kingdom",
    "cid": "515504801004057583",
    "city": "London",
-   "lat": 51.536526599999995,
+   "lat": 51.536529699999996,
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.10137059999999999,
+   "lng": -0.10137499999999999,
    "mid": "/g/11qh96k_tt",
    "name": "Jolene Colebrooke Row",
    "note": "",
@@ -4208,7 +4208,7 @@
    "lists": [
     "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
    ],
-   "lng": -0.1297707,
+   "lng": -0.1297709,
    "mid": "/g/11vf8k5x8b",
    "name": "Tarn Bakery",
    "note": "",
@@ -10208,11 +10208,11 @@
    "address": "Andrea Papandreou 44, Chalandri 152 32",
    "cid": "2317615190766112791",
    "city": "Athens",
-   "lat": 38.019645499999996,
+   "lat": 38.0195413,
    "lists": [
     "z68j_oiET_7aWDaDt7LpUvCnMEdN0g"
    ],
-   "lng": 23.7973178,
+   "lng": 23.7974915,
    "mid": "/g/12hll3sbn",
    "name": "Solo Gelato Chalandri",
    "note": "",
@@ -11983,11 +11983,11 @@
    "address": "115 Hemingford Rd, London N1 1BZ, United Kingdom",
    "cid": "-8343032354699632845",
    "city": "London",
-   "lat": 51.540929299999995,
+   "lat": 51.540927599999996,
    "lists": [
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.113698,
+   "lng": -0.11368769999999999,
    "mid": "/g/11qb503z5l",
    "name": "The Tamil Prince",
    "note": "",
@@ -18921,7 +18921,7 @@
    "lists": [
     "BetPSmKJ1ri15ctvsig9cMcTJPTo5A"
    ],
-   "lng": -77.016853,
+   "lng": -77.0168533,
    "mid": "/g/11y2fksq1_",
    "name": "2fifty Texas BBQ, K St.",
    "note": "",
@@ -25240,6 +25240,42 @@
    "type": "other"
   },
   {
+   "added": "2026-12-16",
+   "address": "26 King St, London WC2E 8HN, United Kingdom",
+   "cid": "-5727046371269854504",
+   "city": "London",
+   "lat": 51.511419499999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1252489,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11p2c85m4f",
+   "name": "ERGON House London",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-16",
+   "address": "6 Glover Dr, London N18 3HF, United Kingdom",
+   "cid": "-4016231964223846737",
+   "city": "London",
+   "lat": 51.6081334,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.046898699999999995,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11vsrsxdyj",
+   "name": "Drumsheds",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-13",
    "address": "52-53 Margaret St, London W1W 8SQ, United Kingdom",
    "cid": "1324758498356701858",
@@ -30139,11 +30175,11 @@
    "address": "207 Belsize Rd, London NW6 4AA, United Kingdom",
    "cid": "-7457681840662864675",
    "city": "London",
-   "lat": 51.538398699999995,
+   "lat": 51.5384293,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.19054179999999998,
+   "lng": -0.19057759999999999,
    "marks": [
     "unverified"
    ],
