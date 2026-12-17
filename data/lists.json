@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-16T01:18:52Z",
+ "generated": "2026-12-17T11:45:24Z",
  "lists": [
   {
    "count": 83,
@@ -5280,12 +5280,12 @@
    "address": "47-51 Caledonian Rd, London N1 9BU, United Kingdom",
    "cid": "-4336452623737091910",
    "city": "London",
-   "lat": 51.5325017,
+   "lat": 51.532500899999995,
    "lists": [
     "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
     "3L9k5wl7vfNJG5ixQcgMhH7ZD11Mlg"
    ],
-   "lng": -0.12026869999999999,
+   "lng": -0.1202573,
    "mid": "/g/11fct0lm28",
    "name": "Flat Iron Kings Cross",
    "note": "",
@@ -33442,11 +33442,11 @@
    "address": "455 Hackney Rd, London E2 9DY, United Kingdom",
    "cid": "6542216991786341626",
    "city": "London",
-   "lat": 51.5323371,
+   "lat": 51.5323448,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0604401,
+   "lng": -0.060444,
    "marks": [
     "unverified"
    ],
