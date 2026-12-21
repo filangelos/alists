@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 576,
+   "count": 579,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516728,
-   "lng": -0.125258,
+   "lat": 51.516872,
+   "lng": -0.125404,
    "name": "London"
   },
   {
@@ -167,7 +167,7 @@
    "count": 42,
    "flag": "🇩🇰",
    "key": "copenhagen",
-   "lat": 55.679416,
+   "lat": 55.679391,
    "lng": 12.58058,
    "name": "Copenhagen"
   },
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-20T10:54:47Z",
+ "generated": "2026-12-21T13:07:11Z",
  "lists": [
   {
    "count": 83,
@@ -444,7 +444,7 @@
    "url": "https://www.google.com/maps/placelists/list/sPUdVz7_eocH35PXclW6pjLN5kzdMw"
   },
   {
-   "count": 54,
+   "count": 56,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
@@ -498,7 +498,7 @@
    "url": "https://www.google.com/maps/placelists/list/Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q"
   },
   {
-   "count": 96,
+   "count": 97,
    "description": "",
    "emoji": "☕️",
    "id": "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 592,
+   "count": 594,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -4928,6 +4928,40 @@
    "type": "drinks"
   },
   {
+   "added": "2026-12-21",
+   "address": "",
+   "cid": "5706884281098590164",
+   "city": "London",
+   "lat": 51.518557699999995,
+   "lists": [
+    "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1409618,
+   "marks": [
+    "unverified"
+   ],
+   "mid": null,
+   "name": "Archetype Coffee",
+   "note": "",
+   "type": "coffee"
+  },
+  {
+   "added": "2026-12-16",
+   "address": "26 King St, London WC2E 8HN, United Kingdom",
+   "cid": "-5727046371269854504",
+   "city": "London",
+   "lat": 51.511419499999995,
+   "lists": [
+    "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
+   ],
+   "lng": -0.1252489,
+   "mid": "/g/11p2c85m4f",
+   "name": "ERGON House London",
+   "note": "",
+   "type": "other"
+  },
+  {
    "address": "Unit 16, Bagley Walk Arches Coal Drops Yard, London N1C 4DH, United Kingdom",
    "cid": "812893998292769969",
    "city": "London",
@@ -6340,7 +6374,7 @@
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
    "lng": -73.99351899999999,
-   "mid": "/g/11zgmdx3n1",
+   "mid": "/m/019rqj",
    "name": "Penn Station",
    "note": "",
    "type": "other"
@@ -8553,6 +8587,21 @@
    "name": "Ria's",
    "note": "",
    "type": "food"
+  },
+  {
+   "address": "66 Great Titchfield St., London W1W 7QJ, United Kingdom",
+   "cid": "242723320702919475",
+   "city": "London",
+   "lat": 51.5184664,
+   "lists": [
+    "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
+    "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
+   ],
+   "lng": -0.1404,
+   "mid": "/g/1v9gtyvf",
+   "name": "Kaffeine",
+   "note": "",
+   "type": "coffee"
   },
   {
    "added": "2026-07-31",
@@ -12306,20 +12355,6 @@
    "type": "coffee"
   },
   {
-   "address": "66 Great Titchfield St., London W1W 7QJ, United Kingdom",
-   "cid": "242723320702919475",
-   "city": "London",
-   "lat": 51.5184608,
-   "lists": [
-    "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
-   ],
-   "lng": -0.1404166,
-   "mid": "/g/1v9gtyvf",
-   "name": "Kaffeine",
-   "note": "",
-   "type": "other"
-  },
-  {
    "address": "Ground Floor, The Standard, 10 Argyle St, London WC1H 8EG, United Kingdom",
    "cid": "9150225904342040825",
    "city": "London",
@@ -13487,11 +13522,11 @@
    "address": "August Bournonvilles Passage 8, 1055 København K, Denmark",
    "cid": "-5928475675052993690",
    "city": "Copenhagen",
-   "lat": 55.67952,
+   "lat": 55.6794691,
    "lists": [
     "PoN5ekWNL_fAx8qNVIEkj3Zs8bB28A"
    ],
-   "lng": 12.586274,
+   "lng": 12.5862172,
    "mid": "/m/080m7_",
    "name": "The Royal Playhouse and The Old Stage",
    "note": "",
@@ -22252,11 +22287,11 @@
    "address": "1503 SW 8th St, Miami, FL 33135, United States",
    "cid": "4785049897074008298",
    "city": "Miami",
-   "lat": 25.765820599999998,
+   "lat": 25.7658238,
    "lists": [
     "ouqcgkKDoqXEMyE1DmnjIdyt5K082g"
    ],
-   "lng": -80.2196779,
+   "lng": -80.2196773,
    "mid": "/g/1hc0vlns0",
    "name": "Azucar Ice Cream - Little Havana",
    "note": "",
@@ -25270,6 +25305,42 @@
    "type": "other"
   },
   {
+   "added": "2026-12-21",
+   "address": "19 Monmouth St, London WC2H 9DD, United Kingdom",
+   "cid": "1652515772335218648",
+   "city": "London",
+   "lat": 51.514546599999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.12674939999999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11vk_dhj93",
+   "name": "Wolfox Speciality Coffee - Covent Garden",
+   "note": "",
+   "type": "coffee"
+  },
+  {
+   "added": "2026-12-21",
+   "address": "",
+   "cid": "-1769225257094660656",
+   "city": "London",
+   "lat": 51.5207202,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.14273929999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": null,
+   "name": "Caravan Fitzrovia",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-18",
    "address": "33-35 Wellington St, London WC2E 7BN, United Kingdom",
    "cid": "2267286960426444174",
@@ -25286,24 +25357,6 @@
    "name": "Heard. Burger Covent Garden",
    "note": "",
    "type": "food"
-  },
-  {
-   "added": "2026-12-16",
-   "address": "26 King St, London WC2E 8HN, United Kingdom",
-   "cid": "-5727046371269854504",
-   "city": "London",
-   "lat": 51.511419499999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1252489,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11p2c85m4f",
-   "name": "ERGON House London",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-12-16",
@@ -30547,11 +30600,11 @@
    "address": "11 Hackney Rd, London E2 7NX, United Kingdom",
    "cid": "1967003980439303656",
    "city": "London",
-   "lat": 51.5274473,
+   "lat": 51.527445199999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0772407,
+   "lng": -0.0772378,
    "marks": [
     "unverified"
    ],
@@ -32209,11 +32262,11 @@
    "address": "Stillorgan Rd, Booterstown, Dublin, A94 V6W3, Ireland",
    "cid": "2271307996296029538",
    "city": "Dublin",
-   "lat": 53.304816499999994,
+   "lat": 53.3048225,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -6.205682599999999,
+   "lng": -6.205677199999999,
    "marks": [
     "unverified"
    ],
