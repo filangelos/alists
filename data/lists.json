@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-21T13:07:11Z",
+ "generated": "2026-12-22T12:46:59Z",
  "lists": [
   {
    "count": 83,
@@ -11702,12 +11702,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.7461852,
+   "lat": 51.746184899999996,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2565145,
+   "lng": -1.2564486,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -12990,11 +12990,11 @@
    "address": "151 3rd St, San Francisco, CA 94103, United States",
    "cid": "-4000145499096786435",
    "city": "San Francisco",
-   "lat": 37.7856634,
+   "lat": 37.7857324,
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.4011185,
+   "lng": -122.4010332,
    "mid": "/m/012_1t",
    "name": "San Francisco Museum of Modern Art",
    "note": "",
@@ -20326,11 +20326,11 @@
    "address": "4 Bene't St, Cambridge CB2 3QN, United Kingdom",
    "cid": "-7023680410176612199",
    "city": "Cambridge",
-   "lat": 52.2040371,
+   "lat": 52.2040581,
    "lists": [
     "1bKFUJWbdDcpXVzJPhpK3ozrxDN9VA"
    ],
-   "lng": 0.1183143,
+   "lng": 0.1183897,
    "mid": "/g/11b6mh0nrk",
    "name": "Bread & Meat",
    "note": "",
@@ -24634,11 +24634,11 @@
    "address": "Garlick Hill, London EC4V 2AF, United Kingdom",
    "cid": "6412240650688375281",
    "city": "London",
-   "lat": 51.511199999999995,
+   "lat": 51.5111949,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.0936571,
+   "lng": -0.0936579,
    "mid": "/m/0dhm2d",
    "name": "St James Garlickhythe",
    "note": "",
@@ -31214,11 +31214,11 @@
    "address": "113 St Marks Pl, New York, NY 10009, United States",
    "cid": "-7127327452575559609",
    "city": "New York",
-   "lat": 40.7270761,
+   "lat": 40.727061299999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.98377959999999,
+   "lng": -73.9837866,
    "marks": [
     "unverified"
    ],
@@ -31358,7 +31358,7 @@
    "address": "329 Kent Ave, Brooklyn, NY 11249, United States",
    "cid": "8495836090338517267",
    "city": "New York",
-   "lat": 40.713432999999995,
+   "lat": 40.7134329,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
