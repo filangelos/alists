@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 579,
+   "count": 582,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516872,
-   "lng": -0.125404,
+   "lat": 51.516566,
+   "lng": -0.125452,
    "name": "London"
   },
   {
@@ -112,7 +112,7 @@
    "flag": "🇺🇸",
    "key": "sanfrancisco",
    "lat": 37.788053,
-   "lng": -122.407834,
+   "lng": -122.407836,
    "name": "San Francisco"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-22T12:46:59Z",
+ "generated": "2026-12-23T12:25:17Z",
  "lists": [
   {
    "count": 83,
@@ -543,7 +543,7 @@
    "url": "https://www.google.com/maps/placelists/list/-WMHW614qSRjA_RMufx2qkSQhM1L9Q"
   },
   {
-   "count": 51,
+   "count": 52,
    "description": "",
    "emoji": "🍺",
    "id": "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 594,
+   "count": 596,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -1373,12 +1373,12 @@
    "address": "39 William IV St, London WC2N 4DD, United Kingdom",
    "cid": "196478056344732283",
    "city": "London",
-   "lat": 51.5095594,
+   "lat": 51.5095751,
    "lists": [
     "JjK_bbiNMWQ4VFtmykPwRKqmNv9Wug",
     "EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
    ],
-   "lng": -0.1263976,
+   "lng": -0.1264035,
    "mid": "/g/11hcz0nxp9",
    "name": "Bancone Covent Garden",
    "note": "",
@@ -5488,11 +5488,11 @@
    "address": "97 St Marks Pl, New York, NY 10009, United States",
    "cid": "6971984010392762983",
    "city": "New York",
-   "lat": 40.727255199999995,
+   "lat": 40.7271819,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9847882,
+   "lng": -73.9848422,
    "mid": "/g/11vr4kgdl1",
    "name": "Led Zeppelin Physical Graffiti Album Cover Location",
    "note": "",
@@ -11270,6 +11270,22 @@
    "type": "other"
   },
   {
+   "added": "2026-12-23",
+   "address": "Riverside House, Water Ln, Richmond TW9 1TH, United Kingdom",
+   "cid": "-7519391121153843153",
+   "city": "London",
+   "far": true,
+   "lat": 51.4589277,
+   "lists": [
+    "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw"
+   ],
+   "lng": -0.3083286,
+   "mid": "/m/051t9sw",
+   "name": "White Cross",
+   "note": "",
+   "type": "drinks"
+  },
+  {
    "added": "2026-09-20",
    "address": "14-16 Rupert St, London W1D 6DD, United Kingdom",
    "cid": "1419630074103272256",
@@ -13032,11 +13048,11 @@
    "address": "270 7th St, San Francisco, CA 94103, United States",
    "cid": "-4520283186847955269",
    "city": "San Francisco",
-   "lat": 37.7770364,
+   "lat": 37.777037199999995,
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.40845119999999,
+   "lng": -122.4084563,
    "mid": "/m/09vwwy6",
    "name": "Sightglass Coffee",
    "note": "",
@@ -25305,6 +25321,60 @@
    "type": "other"
   },
   {
+   "added": "2026-12-23",
+   "address": "10A Gee's Ct, London W1U 1JJ, United Kingdom",
+   "cid": "-8396367115274339656",
+   "city": "London",
+   "lat": 51.5147918,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.15005159999999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11y2bwh01f",
+   "name": "CUP + LID",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-23",
+   "address": "London SW3 4LY, United Kingdom",
+   "cid": "-2727356642870194102",
+   "city": "London",
+   "lat": 51.490459099999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.15957749999999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11p29tbmrj",
+   "name": "Ever After Garden",
+   "note": "",
+   "type": "outdoors"
+  },
+  {
+   "added": "2026-12-23",
+   "address": "24 Henrietta St, London WC2E 8ND, United Kingdom",
+   "cid": "-3021481745508769135",
+   "city": "London",
+   "lat": 51.510911,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.12435349999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11ntcr7yzy",
+   "name": "Lenny’s Apizza",
+   "note": "",
+   "type": "food"
+  },
+  {
    "added": "2026-12-21",
    "address": "19 Monmouth St, London WC2H 9DD, United Kingdom",
    "cid": "1652515772335218648",
@@ -30054,24 +30124,6 @@
    "name": "Short Road Pizza",
    "note": "",
    "type": "food"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "36 Buckingham Palace Rd, London SW1W 0RE, United Kingdom",
-   "cid": "6861224293189494184",
-   "city": "London",
-   "lat": 51.497243,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1447387,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11xmnzyghd",
-   "name": "Hanbaagaasuuteeki",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-07-31",
