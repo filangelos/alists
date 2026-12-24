@@ -76,10 +76,10 @@
  ],
  "cities": [
   {
-   "count": 582,
+   "count": 586,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516566,
+   "lat": 51.516412,
    "lng": -0.125452,
    "name": "London"
   },
@@ -92,7 +92,7 @@
    "name": "New York"
   },
   {
-   "count": 183,
+   "count": 185,
    "flag": "🇬🇷",
    "key": "athens",
    "lat": 37.979158,
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-23T12:25:17Z",
+ "generated": "2026-12-24T12:34:18Z",
  "lists": [
   {
    "count": 83,
@@ -444,7 +444,7 @@
    "url": "https://www.google.com/maps/placelists/list/sPUdVz7_eocH35PXclW6pjLN5kzdMw"
   },
   {
-   "count": 56,
+   "count": 55,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 596,
+   "count": 602,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -4928,25 +4928,6 @@
    "type": "drinks"
   },
   {
-   "added": "2026-12-21",
-   "address": "",
-   "cid": "5706884281098590164",
-   "city": "London",
-   "lat": 51.518557699999995,
-   "lists": [
-    "EPWPuGj7lSwxueWImPWiMFlwzflk_Q",
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1409618,
-   "marks": [
-    "unverified"
-   ],
-   "mid": null,
-   "name": "Archetype Coffee",
-   "note": "",
-   "type": "coffee"
-  },
-  {
    "added": "2026-12-16",
    "address": "26 King St, London WC2E 8HN, United Kingdom",
    "cid": "-5727046371269854504",
@@ -8592,12 +8573,12 @@
    "address": "66 Great Titchfield St., London W1W 7QJ, United Kingdom",
    "cid": "242723320702919475",
    "city": "London",
-   "lat": 51.5184664,
+   "lat": 51.5184608,
    "lists": [
     "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
     "v1Gp6zPRV4mRyKQWoPOoZW_GK5encA"
    ],
-   "lng": -0.1404,
+   "lng": -0.1404166,
    "mid": "/g/1v9gtyvf",
    "name": "Kaffeine",
    "note": "",
@@ -21840,11 +21821,11 @@
    "address": "Paniglgasse 18, 1040 Wien, Austria",
    "cid": "-6268915898472126561",
    "city": "Vienna",
-   "lat": 48.198174599999994,
+   "lat": 48.198159999999994,
    "lists": [
     "OYpq3wOSj3X9d3_-HuFsWoA4E7S8Lw"
    ],
-   "lng": 16.3685203,
+   "lng": 16.368517999999998,
    "mid": "/g/11s3clscws",
    "name": "No Panic Coffee",
    "note": "",
@@ -22303,11 +22284,11 @@
    "address": "1503 SW 8th St, Miami, FL 33135, United States",
    "cid": "4785049897074008298",
    "city": "Miami",
-   "lat": 25.7658238,
+   "lat": 25.765820599999998,
    "lists": [
     "ouqcgkKDoqXEMyE1DmnjIdyt5K082g"
    ],
-   "lng": -80.2196773,
+   "lng": -80.2196779,
    "mid": "/g/1hc0vlns0",
    "name": "Azucar Ice Cream - Little Havana",
    "note": "",
@@ -25317,6 +25298,133 @@
    "lng": -0.0888847,
    "mid": "/g/1wv_rpqm",
    "name": "Bank Station",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "21-22 Weighhouse St, London W1K 5LU, United Kingdom",
+   "cid": "-2967384171399043644",
+   "city": "London",
+   "lat": 51.513382899999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.149918,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11dxs1b1rx",
+   "name": "Comptoir Cafe & Wine",
+   "note": "",
+   "type": "coffee"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "16 Endell St, London WC2H 9BB, United Kingdom",
+   "cid": "-3996434800506972289",
+   "city": "London",
+   "lat": 51.514471199999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.12427139999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/1tnbkl_3",
+   "name": "The 10 Cases",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "19 Kingly St, Carnaby, London W1B 5PY, United Kingdom",
+   "cid": "8616070277584780433",
+   "city": "London",
+   "lat": 51.5129094,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.13954,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11q837pkx1",
+   "name": "Bar Crispin",
+   "note": "",
+   "type": "drinks"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "27 Uxbridge St, London W8 7TQ, United Kingdom",
+   "cid": "-3631123427788029943",
+   "city": "London",
+   "lat": 51.508419499999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.19833409999999999,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11thc16llw",
+   "name": "Akub Restaurant",
+   "note": "",
+   "type": "food"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "Gortinias 3, Kifisia 145 63",
+   "cid": "604464790286002090",
+   "city": "Athens",
+   "far": true,
+   "lat": 38.0842927,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 23.817232,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11ydk1b7x4",
+   "name": "Toad small batch bakery",
+   "note": "",
+   "type": "bakery"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "Nikis 11 str, Athina",
+   "cid": "-1335120861962221752",
+   "city": "Athens",
+   "lat": 37.9748789,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 23.73324,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11vs7n5856",
+   "name": "Burger Disco Club",
+   "note": "",
+   "type": "food"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "93 Kingsland Rd, London E2 8AG, United Kingdom",
+   "cid": "-1888563697654857134",
+   "city": "London",
+   "lat": 51.530476199999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.0774617,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11wfxm35pc",
+   "name": "gram’n degrees",
    "note": "",
    "type": "other"
   },
@@ -31662,11 +31770,11 @@
    "address": "261 7th Ave, New York, NY 10001, United States",
    "cid": "4021870718225789442",
    "city": "New York",
-   "lat": 40.7452152,
+   "lat": 40.7452316,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9945269,
+   "lng": -73.9946059,
    "marks": [
     "unverified"
    ],
