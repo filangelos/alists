@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-24T12:34:18Z",
+ "generated": "2026-12-25T12:20:09Z",
  "lists": [
   {
    "count": 83,
@@ -435,7 +435,7 @@
    "url": "https://www.google.com/maps/placelists/list/Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
   },
   {
-   "count": 56,
+   "count": 57,
    "description": "",
    "emoji": "🍸",
    "id": "sPUdVz7_eocH35PXclW6pjLN5kzdMw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 602,
+   "count": 601,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -4245,6 +4245,21 @@
   },
   {
    "added": "2026-07-31",
+   "address": "16-22 Great Russell St, London WC1B 3NN, United Kingdom",
+   "cid": "-6575755671179315033",
+   "city": "London",
+   "lat": 51.5173707,
+   "lists": [
+    "sPUdVz7_eocH35PXclW6pjLN5kzdMw"
+   ],
+   "lng": -0.1291737,
+   "mid": "/g/11gccbrwjr",
+   "name": "The Coral Room",
+   "note": "",
+   "type": "drinks"
+  },
+  {
+   "added": "2026-07-31",
    "address": "100 Shoreditch High St, London E1 6JQ, United Kingdom",
    "cid": "-1841528365797964735",
    "city": "London",
@@ -5469,11 +5484,11 @@
    "address": "97 St Marks Pl, New York, NY 10009, United States",
    "cid": "6971984010392762983",
    "city": "New York",
-   "lat": 40.7271819,
+   "lat": 40.7272736,
    "lists": [
     "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
    ],
-   "lng": -73.9848422,
+   "lng": -73.9847747,
    "mid": "/g/11vr4kgdl1",
    "name": "Led Zeppelin Physical Graffiti Album Cover Location",
    "note": "",
@@ -11699,12 +11714,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.746184899999996,
+   "lat": 51.7461852,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2564486,
+   "lng": -1.2565145,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -21821,11 +21836,11 @@
    "address": "Paniglgasse 18, 1040 Wien, Austria",
    "cid": "-6268915898472126561",
    "city": "Vienna",
-   "lat": 48.198159999999994,
+   "lat": 48.198174599999994,
    "lists": [
     "OYpq3wOSj3X9d3_-HuFsWoA4E7S8Lw"
    ],
-   "lng": 16.368517999999998,
+   "lng": 16.3685203,
    "mid": "/g/11s3clscws",
    "name": "No Panic Coffee",
    "note": "",
@@ -23516,11 +23531,11 @@
    "address": "La Rambla, 83, 08001 Barcelona, Spain",
    "cid": "-3907683098764893929",
    "city": "Barcelona",
-   "lat": 41.3816159,
+   "lat": 41.3816151,
    "lists": [
     "xlDpmgCQ5_lBbi8ssDx2jU2o9Ecd0A"
    ],
-   "lng": 2.1725772,
+   "lng": 2.1725754,
    "mid": "/g/120x66ln",
    "name": "Pastisseria Escribà",
    "note": "",
@@ -31374,11 +31389,11 @@
    "address": "113 St Marks Pl, New York, NY 10009, United States",
    "cid": "-7127327452575559609",
    "city": "New York",
-   "lat": 40.727061299999995,
+   "lat": 40.7270617,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9837866,
+   "lng": -73.9837864,
    "marks": [
     "unverified"
    ],
@@ -32305,24 +32320,6 @@
    "name": "Naked & Famous Bar",
    "note": "",
    "type": "drinks"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "16-22 Great Russell St, London WC1B 3NN, United Kingdom",
-   "cid": "-6575755671179315033",
-   "city": "London",
-   "lat": 51.5173707,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1291737,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11gccbrwjr",
-   "name": "The Coral Room",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-07-31",
