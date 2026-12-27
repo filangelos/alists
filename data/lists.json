@@ -76,27 +76,27 @@
  ],
  "cities": [
   {
-   "count": 586,
+   "count": 588,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.516412,
-   "lng": -0.125452,
+   "lat": 51.515883,
+   "lng": -0.125555,
    "name": "London"
   },
   {
-   "count": 271,
+   "count": 272,
    "flag": "🇺🇸",
    "key": "newyork",
-   "lat": 40.729352,
-   "lng": -73.990109,
+   "lat": 40.729121,
+   "lng": -73.990119,
    "name": "New York"
   },
   {
-   "count": 185,
+   "count": 186,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.979158,
-   "lng": 23.745916,
+   "lat": 37.97915,
+   "lng": 23.745475,
    "name": "Athens"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-26T11:45:53Z",
+ "generated": "2026-12-27T11:53:05Z",
  "lists": [
   {
    "count": 83,
@@ -453,7 +453,7 @@
    "url": "https://www.google.com/maps/placelists/list/EPWPuGj7lSwxueWImPWiMFlwzflk_Q"
   },
   {
-   "count": 172,
+   "count": 173,
    "description": "",
    "emoji": "🗽",
    "id": "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA",
@@ -498,7 +498,7 @@
    "url": "https://www.google.com/maps/placelists/list/Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q"
   },
   {
-   "count": 97,
+   "count": 96,
    "description": "",
    "emoji": "☕️",
    "id": "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
@@ -849,7 +849,7 @@
    "url": "https://www.google.com/maps/placelists/list/AOQCl0fcx_KMuOI2WnrNeTsD_Ehyew"
   },
   {
-   "count": 57,
+   "count": 58,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 601,
+   "count": 604,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -5450,6 +5450,21 @@
    "type": "shops"
   },
   {
+   "added": "2026-12-27",
+   "address": "Newark, NJ 07114, United States",
+   "cid": "-5479838169944296826",
+   "city": "New York",
+   "lat": 40.6884837,
+   "lists": [
+    "iZsdBJgdcmOnT-oQXUHW2mHmIlWYrA"
+   ],
+   "lng": -74.17686359999999,
+   "mid": "/m/01l5hm",
+   "name": "Newark Liberty International Airport",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-07-31",
    "address": "164 Mott St, New York, NY 10013, United States",
    "cid": "-2267805717231399037",
@@ -8781,21 +8796,6 @@
    "lng": -0.0769985,
    "mid": "/g/11k4zw2bt7",
    "name": "Nagare Coffee",
-   "note": "",
-   "type": "coffee"
-  },
-  {
-   "added": "2026-08-01",
-   "address": "28 Blandford St, London W1U 4BZ",
-   "cid": "-6961619835943950020",
-   "city": "London",
-   "lat": 51.518510799999994,
-   "lists": [
-    "JcZsXMLw70PCxC_GPu-QI5egq-oNiw"
-   ],
-   "lng": -0.15304959999999998,
-   "mid": null,
-   "name": "Cup of Joy Marylebone",
    "note": "",
    "type": "coffee"
   },
@@ -24522,6 +24522,21 @@
    "type": "sights"
   },
   {
+   "added": "2026-12-27",
+   "address": "Richmond TW9 3EG, United Kingdom",
+   "cid": "3539421321709118513",
+   "city": "London",
+   "lat": 51.4824963,
+   "lists": [
+    "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
+   ],
+   "lng": -0.2945309,
+   "mid": "/g/11l6_9zwg6",
+   "name": "Christmas at Kew",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-11-22",
    "address": "21 Eccleston Pl, London SW1W 9NF, United Kingdom",
    "cid": "-695258360547979582",
@@ -25313,6 +25328,114 @@
    "lng": -0.0888847,
    "mid": "/g/1wv_rpqm",
    "name": "Bank Station",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "Iraklidon 10, Athina 118 51",
+   "cid": "-5301487894368433192",
+   "city": "Athens",
+   "lat": 37.9750928,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 23.719034399999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11ykypcpfd",
+   "name": "Cinapos",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "47b Great Marlborough St, London W1F 7JP, United Kingdom",
+   "cid": "6516955362206794496",
+   "city": "London",
+   "lat": 51.514374499999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1384772,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11q1rhtmtb",
+   "name": "Sucre Restaurant",
+   "note": "",
+   "type": "food"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "35 Earlham St, Seven Dials, London WC2H 9LD, United Kingdom",
+   "cid": "2777399248789297679",
+   "city": "London",
+   "lat": 51.5138764,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1264947,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11l5kh2pxn",
+   "name": "STAKEHAUS - Seven Dials Market",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "31 Dover St, London W1S 4ND, United Kingdom",
+   "cid": "-7672662878933246856",
+   "city": "London",
+   "lat": 51.5090504,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.143097,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11mrmv4tvp",
+   "name": "Dover Street Counter",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "23 Charlotte St., London W1T 1RW, United Kingdom",
+   "cid": "8133965973215182994",
+   "city": "London",
+   "lat": 51.5186158,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1350523,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11vr9y6ylb",
+   "name": "Chuck’s",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-27",
+   "address": "5 Old Quebec St, London W1H 7AF, United Kingdom",
+   "cid": "-6561332467894784221",
+   "city": "London",
+   "lat": 51.514047,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1580906,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11whjn5zqp",
+   "name": "ZULA",
    "note": "",
    "type": "other"
   },
@@ -26672,24 +26795,6 @@
    "name": "THE BARN Café Charlotte Street",
    "note": "",
    "type": "coffee"
-  },
-  {
-   "added": "2026-08-20",
-   "address": "47 Maida Vale, London W9 1SH, United Kingdom",
-   "cid": "4288034983338519918",
-   "city": "London",
-   "lat": 51.525993199999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.178708,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11h1jq6gkl",
-   "name": "Chelo",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-08-19",
@@ -31785,11 +31890,11 @@
    "address": "261 7th Ave, New York, NY 10001, United States",
    "cid": "4021870718225789442",
    "city": "New York",
-   "lat": 40.7452316,
+   "lat": 40.7452314,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9946059,
+   "lng": -73.9946051,
    "marks": [
     "unverified"
    ],
@@ -32282,24 +32387,6 @@
    ],
    "mid": "/g/11yw25c518",
    "name": "FOU",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "22 Charlotte St., London W1T 2NB, United Kingdom",
-   "cid": "7285162156480373156",
-   "city": "London",
-   "lat": 51.518734599999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1348487,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11bwp1ymt3",
-   "name": "The Ninth",
    "note": "",
    "type": "other"
   },
@@ -32941,24 +33028,6 @@
    "name": "Claridge's Bakery",
    "note": "",
    "type": "bakery"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "Brook St, London W1K 4HR, United Kingdom",
-   "cid": "3794048101439825545",
-   "city": "London",
-   "lat": 51.5124212,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1478613,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/m/04vtkg",
-   "name": "Claridge's",
-   "note": "",
-   "type": "other"
   },
   {
    "added": "2026-07-31",
