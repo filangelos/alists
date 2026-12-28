@@ -76,11 +76,11 @@
  ],
  "cities": [
   {
-   "count": 588,
+   "count": 592,
    "flag": "🇬🇧",
    "key": "london",
-   "lat": 51.515883,
-   "lng": -0.125555,
+   "lat": 51.515768,
+   "lng": -0.125615,
    "name": "London"
   },
   {
@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 186,
+   "count": 187,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.97915,
-   "lng": 23.745475,
+   "lat": 37.979158,
+   "lng": 23.745034,
    "name": "Athens"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-27T11:53:05Z",
+ "generated": "2026-12-28T14:28:05Z",
  "lists": [
   {
    "count": 83,
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 48,
+   "count": 49,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -489,7 +489,7 @@
    "url": "https://www.google.com/maps/placelists/list/v8TD7Dw3Jhw4hLeUewfXeoAPI9ZdMQ"
   },
   {
-   "count": 21,
+   "count": 22,
    "description": "",
    "emoji": "🍕",
    "id": "Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q",
@@ -840,7 +840,7 @@
    "url": "https://www.google.com/maps/placelists/list/GKisytWSll7vuIl4J-IB-trwwG3INA"
   },
   {
-   "count": 33,
+   "count": 34,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "AOQCl0fcx_KMuOI2WnrNeTsD_Ehyew",
@@ -849,7 +849,7 @@
    "url": "https://www.google.com/maps/placelists/list/AOQCl0fcx_KMuOI2WnrNeTsD_Ehyew"
   },
   {
-   "count": 58,
+   "count": 59,
    "description": "",
    "emoji": "💂‍♂️",
    "id": "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 604,
+   "count": 605,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -3548,6 +3548,21 @@
    "name": "Stavros Niarchos Foundation Cultural Center",
    "note": "",
    "type": "other"
+  },
+  {
+   "added": "2026-12-13",
+   "address": "52-53 Margaret St, London W1W 8SQ, United Kingdom",
+   "cid": "1324758498356701858",
+   "city": "London",
+   "lat": 51.516482599999996,
+   "lists": [
+    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
+   ],
+   "lng": -0.1414829,
+   "mid": "/g/11x0h376r5",
+   "name": "Fred Bakery Oxford Circus",
+   "note": "",
+   "type": "bakery"
   },
   {
    "added": "2026-12-20",
@@ -8452,6 +8467,21 @@
    "type": "other"
   },
   {
+   "added": "2026-12-23",
+   "address": "24 Henrietta St, London WC2E 8ND, United Kingdom",
+   "cid": "-3021481745508769135",
+   "city": "London",
+   "lat": 51.510911,
+   "lists": [
+    "Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q"
+   ],
+   "lng": -0.12435349999999999,
+   "mid": "/g/11ntcr7yzy",
+   "name": "Lenny’s Apizza",
+   "note": "",
+   "type": "food"
+  },
+  {
    "added": "2026-07-31",
    "address": "122 Bethnal Grn Rd, London E2 6DG, United Kingdom",
    "cid": "3138223061755566022",
@@ -11714,12 +11744,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.7461852,
+   "lat": 51.746184899999996,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2565145,
+   "lng": -1.2564486,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -13030,11 +13060,11 @@
    "address": "87 McAllister St, San Francisco, CA 94102, United States",
    "cid": "-6015040924209071010",
    "city": "San Francisco",
-   "lat": 37.780811,
+   "lat": 37.7808268,
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.4133439,
+   "lng": -122.4133471,
    "mid": "/g/11j54w2gpd",
    "name": "Arsicault Bakery Civic Center",
    "note": "",
@@ -24060,6 +24090,21 @@
    "type": "outdoors"
   },
   {
+   "added": "2026-12-28",
+   "address": "181 Piccadilly, London W1A 1ER, United Kingdom",
+   "cid": "6355725797636780725",
+   "city": "London",
+   "lat": 51.5083687,
+   "lists": [
+    "AOQCl0fcx_KMuOI2WnrNeTsD_Ehyew"
+   ],
+   "lng": -0.13831,
+   "mid": "/g/11xpr25wg",
+   "name": "Fortnum & Mason",
+   "note": "",
+   "type": "other"
+  },
+  {
    "address": "Chester Rd, London NW1 4NR, United Kingdom",
    "cid": "6630807209098711892",
    "city": "London",
@@ -24520,6 +24565,21 @@
    "name": "The British Museum",
    "note": "",
    "type": "sights"
+  },
+  {
+   "added": "2026-12-28",
+   "address": "22 Bishopsgate, London EC2N 4AB, United Kingdom",
+   "cid": "3046499729134081103",
+   "city": "London",
+   "lat": 51.514530099999995,
+   "lists": [
+    "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
+   ],
+   "lng": -0.08297109999999999,
+   "mid": "/g/11vd3k_z2s",
+   "name": "Horizon 22",
+   "note": "",
+   "type": "other"
   },
   {
    "added": "2026-12-27",
@@ -25332,6 +25392,79 @@
    "type": "other"
   },
   {
+   "added": "2026-12-28",
+   "address": "Βίτσα, Ζαγόρι 440 07",
+   "cid": "-753685902777069824",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.872791199999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.7466583,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/1v5xgts8",
+   "name": "ZAGORI SUITES LUXURY RESIDENCES",
+   "note": "",
+   "type": "stay"
+  },
+  {
+   "added": "2026-12-28",
+   "address": "26 Kingly St, Carnaby, London W1B 5QD, United Kingdom",
+   "cid": "4503650299330131503",
+   "city": "London",
+   "lat": 51.513221099999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1398521,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11nw2glpts",
+   "name": "Solis - Chicken & Steak Grill Soho",
+   "note": "",
+   "type": "food"
+  },
+  {
+   "added": "2026-12-28",
+   "address": "2 Kingly St, Carnaby, London W1B 5PB, United Kingdom",
+   "cid": "-1084316597567741943",
+   "city": "London",
+   "lat": 51.51224,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1386407,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11yyvg30h8",
+   "name": "Padella Soho",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-28",
+   "address": "54 James St., London W1U 1HE, United Kingdom",
+   "cid": "-6945710105764892872",
+   "city": "London",
+   "lat": 51.5157752,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": -0.1507561,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11zwqv9mhf",
+   "name": "Manna - Smash Burgers Marylebone",
+   "note": "",
+   "type": "food"
+  },
+  {
    "added": "2026-12-27",
    "address": "Iraklidon 10, Athina 118 51",
    "cid": "-5301487894368433192",
@@ -25603,24 +25736,6 @@
    "type": "outdoors"
   },
   {
-   "added": "2026-12-23",
-   "address": "24 Henrietta St, London WC2E 8ND, United Kingdom",
-   "cid": "-3021481745508769135",
-   "city": "London",
-   "lat": 51.510911,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.12435349999999999,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11ntcr7yzy",
-   "name": "Lenny’s Apizza",
-   "note": "",
-   "type": "food"
-  },
-  {
    "added": "2026-12-21",
    "address": "19 Monmouth St, London WC2H 9DD, United Kingdom",
    "cid": "1652515772335218648",
@@ -25691,24 +25806,6 @@
    "name": "Drumsheds",
    "note": "",
    "type": "other"
-  },
-  {
-   "added": "2026-12-13",
-   "address": "52-53 Margaret St, London W1W 8SQ, United Kingdom",
-   "cid": "1324758498356701858",
-   "city": "London",
-   "lat": 51.516482599999996,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1414829,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11x0h376r5",
-   "name": "Fred Bakery Oxford Circus",
-   "note": "",
-   "type": "bakery"
   },
   {
    "added": "2026-12-07",
@@ -30728,24 +30825,6 @@
    ],
    "mid": "/g/11nbb4j9d4",
    "name": "Darlish Ice Cream",
-   "note": "",
-   "type": "gelato"
-  },
-  {
-   "added": "2026-07-31",
-   "address": "1 Kingly St, Carnaby, London W1B 5PA, United Kingdom",
-   "cid": "-3408621036029153467",
-   "city": "London",
-   "lat": 51.512119999999996,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": -0.1385478,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11w3fpjcl8",
-   "name": "Big Kid Ice Cream",
    "note": "",
    "type": "gelato"
   },
