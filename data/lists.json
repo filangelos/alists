@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 187,
+   "count": 188,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.979158,
-   "lng": 23.745034,
+   "lat": 37.97915,
+   "lng": 23.744249,
    "name": "Athens"
   },
   {
@@ -112,7 +112,7 @@
    "flag": "🇺🇸",
    "key": "sanfrancisco",
    "lat": 37.788053,
-   "lng": -122.407835,
+   "lng": -122.407836,
    "name": "San Francisco"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-28T14:28:05Z",
+ "generated": "2026-12-29T13:39:01Z",
  "lists": [
   {
    "count": 83,
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 49,
+   "count": 50,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -3548,6 +3548,22 @@
    "name": "Stavros Niarchos Foundation Cultural Center",
    "note": "",
    "type": "other"
+  },
+  {
+   "added": "2026-12-24",
+   "address": "Gortinias 3, Kifisia 145 63",
+   "cid": "604464790286002090",
+   "city": "Athens",
+   "far": true,
+   "lat": 38.0842927,
+   "lists": [
+    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
+   ],
+   "lng": 23.817232,
+   "mid": "/g/11ydk1b7x4",
+   "name": "Toad small batch bakery",
+   "note": "",
+   "type": "bakery"
   },
   {
    "added": "2026-12-13",
@@ -13074,11 +13090,11 @@
    "address": "270 7th St, San Francisco, CA 94103, United States",
    "cid": "-4520283186847955269",
    "city": "San Francisco",
-   "lat": 37.777038,
+   "lat": 37.777037199999995,
    "lists": [
     "AWSOYO6AgT2MrqdNU8ucmwh2eja2uw"
    ],
-   "lng": -122.4084532,
+   "lng": -122.4084563,
    "mid": "/m/09vwwy6",
    "name": "Sightglass Coffee",
    "note": "",
@@ -25392,6 +25408,24 @@
    "type": "other"
   },
   {
+   "added": "2026-12-29",
+   "address": "Evridamantos 26, Athina 117 45",
+   "cid": "-5210862234686835234",
+   "city": "Athens",
+   "lat": 37.956184,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 23.7175039,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11_0lp2wjs",
+   "name": "STEGI01",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-28",
    "address": "Βίτσα, Ζαγόρι 440 07",
    "cid": "-753685902777069824",
@@ -25643,25 +25677,6 @@
    "name": "Akub Restaurant",
    "note": "",
    "type": "food"
-  },
-  {
-   "added": "2026-12-24",
-   "address": "Gortinias 3, Kifisia 145 63",
-   "cid": "604464790286002090",
-   "city": "Athens",
-   "far": true,
-   "lat": 38.0842927,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": 23.817232,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11ydk1b7x4",
-   "name": "Toad small batch bakery",
-   "note": "",
-   "type": "bakery"
   },
   {
    "added": "2026-12-24",
@@ -34753,11 +34768,11 @@
    "address": "175 Orchard St, New York, NY 10002, United States",
    "cid": "-6314439162183615711",
    "city": "New York",
-   "lat": 40.7217573,
+   "lat": 40.721755,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9886214,
+   "lng": -73.98859,
    "marks": [
     "unverified"
    ],
