@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 188,
+   "count": 196,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.97915,
-   "lng": 23.744249,
+   "lat": 37.979691,
+   "lng": 23.742849,
    "name": "Athens"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-29T13:39:01Z",
+ "generated": "2026-12-30T12:55:39Z",
  "lists": [
   {
    "count": 83,
@@ -426,7 +426,7 @@
    "url": "https://www.google.com/maps/placelists/list/ZkzMjrM6SXWD7BtpwoxAgg"
   },
   {
-   "count": 50,
+   "count": 51,
    "description": "",
    "emoji": "🥖",
    "id": "Erx85_Y4gKkhT_4MERn11iWshw_Ynw",
@@ -498,7 +498,7 @@
    "url": "https://www.google.com/maps/placelists/list/Yt-dj0tXqiRkFg4wXamQ1maNGEM1-Q"
   },
   {
-   "count": 96,
+   "count": 97,
    "description": "",
    "emoji": "☕️",
    "id": "JcZsXMLw70PCxC_GPu-QI5egq-oNiw",
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 605,
+   "count": 611,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -3548,6 +3548,22 @@
    "name": "Stavros Niarchos Foundation Cultural Center",
    "note": "",
    "type": "other"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Πλ. Ανδρέα Παπανδρέου 2, Ioannina 452 21",
+   "cid": "-4655750920907303830",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.6661353,
+   "lists": [
+    "Erx85_Y4gKkhT_4MERn11iWshw_Ynw"
+   ],
+   "lng": 20.8541034,
+   "mid": "/g/11bysjn4ch",
+   "name": "Select Bougatsa",
+   "note": "",
+   "type": "bakery"
   },
   {
    "added": "2026-12-24",
@@ -8646,6 +8662,22 @@
    "type": "food"
   },
   {
+   "added": "2026-12-30",
+   "address": "Str. Katsimítrou 4, Ioannina 454 44",
+   "cid": "-5117251197621563947",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.6668473,
+   "lists": [
+    "JcZsXMLw70PCxC_GPu-QI5egq-oNiw"
+   ],
+   "lng": 20.8540661,
+   "mid": "/g/11f32c_fsz",
+   "name": "Kofi Microroastery",
+   "note": "",
+   "type": "coffee"
+  },
+  {
    "address": "66 Great Titchfield St., London W1W 7QJ, United Kingdom",
    "cid": "242723320702919475",
    "city": "London",
@@ -10372,12 +10404,12 @@
    "address": "6 Bene't St, Cambridge CB2 3QN, United Kingdom",
    "cid": "-7601631483800629955",
    "city": "Cambridge",
-   "lat": 52.2040267,
+   "lat": 52.2040137,
    "lists": [
     "z68j_oiET_7aWDaDt7LpUvCnMEdN0g",
     "1bKFUJWbdDcpXVzJPhpK3ozrxDN9VA"
    ],
-   "lng": 0.1182208,
+   "lng": 0.1182285,
    "mid": "/g/11c2pytph2",
    "name": "Jack's Gelato",
    "note": "",
@@ -18354,11 +18386,11 @@
    "address": "",
    "cid": "7775298526915255370",
    "city": "Oxford",
-   "lat": 51.7516658,
+   "lat": 51.751720299999995,
    "lists": [
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.263197,
+   "lng": -1.2633588999999998,
    "mid": null,
    "name": "Oxford Castle & Prison",
    "note": "",
@@ -25408,6 +25440,138 @@
    "type": "other"
   },
   {
+   "added": "2026-12-30",
+   "address": "XP9H+9F, Mikro Papigko 440 04",
+   "cid": "6932218830483448260",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.968434699999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.7285429,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11lttjhl0x",
+   "name": "Ikojenia traditional lodge-MINOY modernon kafeneion",
+   "note": "",
+   "type": "coffee"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Zagori 440 07",
+   "cid": "3176813899663547150",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.8693516,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.7645294,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/12hkfhlgz",
+   "name": "Misiou ancient stone bridge",
+   "note": "",
+   "type": "sights"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Επαρ. Οδ. Ασφάκας - Βρυσοχωρίου, Zagori 440 07",
+   "cid": "-5151187888707825209",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.8549627,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.774148699999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11dxm1wrk7",
+   "name": "Kapetan Arkouda Bridge",
+   "note": "",
+   "type": "sights"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Epar.Od. Asfaka - Vrisochoriou, Zagori 440 07",
+   "cid": "3137740615332386678",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.862114,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.7753752,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/12hn57690",
+   "name": "Kokkorou ancient stone bridge",
+   "note": "",
+   "type": "sights"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Monodendri 440 07",
+   "cid": "3571529811911406762",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.882263099999996,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.748645699999997,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11cm3qs23t",
+   "name": "The Pies of Frosso",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "Λιούμπα 440 04",
+   "cid": "8892232962771050691",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.883993,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.6327401,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11f0l2vvfd",
+   "name": "Χάσκος Κρεοπωλείο",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2026-12-30",
+   "address": "",
+   "cid": "-7212837463228615848",
+   "city": "Athens",
+   "lat": 38.0357413,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 23.827761199999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": null,
+   "name": "KINJO Japanese Restobar",
+   "note": "",
+   "type": "other"
+  },
+  {
    "added": "2026-12-29",
    "address": "Evridamantos 26, Athina 117 45",
    "cid": "-5210862234686835234",
@@ -25424,25 +25588,6 @@
    "name": "STEGI01",
    "note": "",
    "type": "other"
-  },
-  {
-   "added": "2026-12-28",
-   "address": "Βίτσα, Ζαγόρι 440 07",
-   "cid": "-753685902777069824",
-   "city": "Athens",
-   "far": true,
-   "lat": 39.872791199999995,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": 20.7466583,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/1v5xgts8",
-   "name": "ZAGORI SUITES LUXURY RESIDENCES",
-   "note": "",
-   "type": "stay"
   },
   {
    "added": "2026-12-28",
@@ -31155,11 +31300,11 @@
    "address": "81 Goldsmiths Row, London E2 8QR, United Kingdom",
    "cid": "-8073065279674498424",
    "city": "London",
-   "lat": 51.533153399999996,
+   "lat": 51.5331397,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0654155,
+   "lng": -0.0653424,
    "marks": [
     "unverified"
    ],
@@ -31498,11 +31643,11 @@
    "address": "177 Orchard St, New York, NY 10002, United States",
    "cid": "6874209058699743227",
    "city": "New York",
-   "lat": 40.7217896,
+   "lat": 40.7218164,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.988479,
+   "lng": -73.9885568,
    "marks": [
     "unverified"
    ],
