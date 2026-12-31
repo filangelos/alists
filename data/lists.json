@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 196,
+   "count": 195,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.979691,
-   "lng": 23.742849,
+   "lat": 37.979689,
+   "lng": 23.743049,
    "name": "Athens"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-30T12:55:39Z",
+ "generated": "2026-12-31T13:13:46Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 611,
+   "count": 610,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -3304,11 +3304,11 @@
    "address": "Fokionos 2, Athina 105 63",
    "cid": "3547706470700605941",
    "city": "Athens",
-   "lat": 37.9757256,
+   "lat": 37.975606,
    "lists": [
     "ZkzMjrM6SXWD7BtpwoxAgg"
    ],
-   "lng": 23.730558499999997,
+   "lng": 23.7305291,
    "mid": "/g/11r9j2__d",
    "name": "heteroclito",
    "note": "",
@@ -24769,11 +24769,11 @@
    "address": "Garlick Hill, London EC4V 2AF, United Kingdom",
    "cid": "6412240650688375281",
    "city": "London",
-   "lat": 51.5111949,
+   "lat": 51.5111941,
    "lists": [
     "LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
    ],
-   "lng": -0.0936579,
+   "lng": -0.09365799999999999,
    "mid": "/m/0dhm2d",
    "name": "St James Garlickhythe",
    "note": "",
@@ -25440,6 +25440,25 @@
    "type": "other"
   },
   {
+   "added": "2026-12-31",
+   "address": "XQVP+HM, Zagori 440 04",
+   "cid": "-7549660110969432542",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.9939629,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.786660899999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11xy__k4s9",
+   "name": "Δρακόλιμνη Τύμφης",
+   "note": "",
+   "type": "outdoors"
+  },
+  {
    "added": "2026-12-30",
    "address": "XP9H+9F, Mikro Papigko 440 04",
    "cid": "6932218830483448260",
@@ -25457,25 +25476,6 @@
    "name": "Ikojenia traditional lodge-MINOY modernon kafeneion",
    "note": "",
    "type": "coffee"
-  },
-  {
-   "added": "2026-12-30",
-   "address": "Zagori 440 07",
-   "cid": "3176813899663547150",
-   "city": "Athens",
-   "far": true,
-   "lat": 39.8693516,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": 20.7645294,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/12hkfhlgz",
-   "name": "Misiou ancient stone bridge",
-   "note": "",
-   "type": "sights"
   },
   {
    "added": "2026-12-30",
@@ -25517,25 +25517,6 @@
   },
   {
    "added": "2026-12-30",
-   "address": "Monodendri 440 07",
-   "cid": "3571529811911406762",
-   "city": "Athens",
-   "far": true,
-   "lat": 39.882263099999996,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": 20.748645699999997,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/11cm3qs23t",
-   "name": "The Pies of Frosso",
-   "note": "",
-   "type": "other"
-  },
-  {
-   "added": "2026-12-30",
    "address": "Λιούμπα 440 04",
    "cid": "8892232962771050691",
    "city": "Athens",
@@ -25558,11 +25539,11 @@
    "address": "",
    "cid": "-7212837463228615848",
    "city": "Athens",
-   "lat": 38.0357413,
+   "lat": 38.035744,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": 23.827761199999998,
+   "lng": 23.827757899999998,
    "marks": [
     "unverified"
    ],
@@ -30993,11 +30974,11 @@
    "address": "Arch 151 Tilbury Rd, London E10 6RE, United Kingdom",
    "cid": "-7147580270950109940",
    "city": "London",
-   "lat": 51.5701719,
+   "lat": 51.5700842,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.0086544,
+   "lng": -0.0087488,
    "marks": [
     "unverified"
    ],
