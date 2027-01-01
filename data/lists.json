@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 195,
+   "count": 197,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.979689,
-   "lng": 23.743049,
+   "lat": 37.979692,
+   "lng": 23.74265,
    "name": "Athens"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2026-12-31T13:13:46Z",
+ "generated": "2027-01-01T13:45:23Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 610,
+   "count": 612,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -11792,12 +11792,12 @@
    "address": "1 Folly Brg, Oxford OX1 4JU, United Kingdom",
    "cid": "-5699494731466960585",
    "city": "Oxford",
-   "lat": 51.746184899999996,
+   "lat": 51.7461852,
    "lists": [
     "jRZhjL5dOj_B0sBdawAmyGFTIBSLEw",
     "EsFbFcXfL16-43kJQ5k3UQ16y6qeVw"
    ],
-   "lng": -1.2564486,
+   "lng": -1.2565145,
    "mid": "/g/12lksq34x",
    "name": "The Folly Restaurant",
    "note": "",
@@ -25440,6 +25440,44 @@
    "type": "other"
   },
   {
+   "added": "2027-01-01",
+   "address": "Vradeto 440 07",
+   "cid": "-2614019635339538051",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.9070914,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.751766399999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11b6jk9ftw",
+   "name": "Oxya Viewpoint",
+   "note": "",
+   "type": "outdoors"
+  },
+  {
+   "added": "2027-01-01",
+   "address": "E90, Konitsa 441 00",
+   "cid": "-346318650736930634",
+   "city": "Athens",
+   "far": true,
+   "lat": 40.0191167,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.7852189,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/12hp5rk8_",
+   "name": "Panagia Stomiou Monastery",
+   "note": "",
+   "type": "sights"
+  },
+  {
    "added": "2026-12-31",
    "address": "XQVP+HM, Zagori 440 04",
    "cid": "-7549660110969432542",
@@ -30848,11 +30886,11 @@
    "address": "30 Rupert St, London W1D 6DL, United Kingdom",
    "cid": "1457660498308052845",
    "city": "London",
-   "lat": 51.5111755,
+   "lat": 51.5111996,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -0.13265449999999998,
+   "lng": -0.1326591,
    "marks": [
     "unverified"
    ],
@@ -31624,11 +31662,11 @@
    "address": "177 Orchard St, New York, NY 10002, United States",
    "cid": "6874209058699743227",
    "city": "New York",
-   "lat": 40.7218164,
+   "lat": 40.7217896,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.9885568,
+   "lng": -73.988479,
    "marks": [
     "unverified"
    ],
