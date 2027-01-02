@@ -92,11 +92,11 @@
    "name": "New York"
   },
   {
-   "count": 197,
+   "count": 198,
    "flag": "🇬🇷",
    "key": "athens",
-   "lat": 37.979692,
-   "lng": 23.74265,
+   "lat": 37.979753,
+   "lng": 23.742634,
    "name": "Athens"
   },
   {
@@ -132,11 +132,11 @@
    "name": "Singapore"
   },
   {
-   "count": 58,
+   "count": 59,
    "flag": "🇫🇷",
    "key": "paris",
-   "lat": 48.864524,
-   "lng": 2.340923,
+   "lat": 48.864618,
+   "lng": 2.340327,
    "name": "Paris"
   },
   {
@@ -396,7 +396,7 @@
    "name": "Hawaii"
   }
  ],
- "generated": "2027-01-01T13:45:23Z",
+ "generated": "2027-01-02T12:21:06Z",
  "lists": [
   {
    "count": 83,
@@ -858,7 +858,7 @@
    "url": "https://www.google.com/maps/placelists/list/LeBvuQtX1Ic-QLDMtSbLeP7YPii8Zw"
   },
   {
-   "count": 612,
+   "count": 614,
    "description": "",
    "emoji": "⏩️",
    "id": "ESLiHnfITrKgygvbuUgSaHHKwn8h5g",
@@ -10361,11 +10361,11 @@
    "address": "Andrea Papandreou 44, Chalandri 152 32",
    "cid": "2317615190766112791",
    "city": "Athens",
-   "lat": 38.0195413,
+   "lat": 38.0196685,
    "lists": [
     "z68j_oiET_7aWDaDt7LpUvCnMEdN0g"
    ],
-   "lng": 23.7974915,
+   "lng": 23.7973604,
    "mid": "/g/12hll3sbn",
    "name": "Solo Gelato Chalandri",
    "note": "",
@@ -25440,6 +25440,62 @@
    "type": "other"
   },
   {
+   "added": "2027-01-02",
+   "address": "69 Av. Kléber, 75116 Paris, France",
+   "cid": "-958443869896958690",
+   "city": "Paris",
+   "lat": 48.8656939,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 2.2895529999999997,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/1tp26lgy",
+   "name": "Chez Zhong",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2027-01-02",
+   "address": "Leof. Archiepiskopou Makariou 11, Ioannina 452 21",
+   "cid": "-8094409699721330937",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.662473899999995,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.860247899999997,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11wvls4by2",
+   "name": "M.E.S.S.",
+   "note": "",
+   "type": "other"
+  },
+  {
+   "added": "2027-01-02",
+   "address": "Sakka 20, Ioannina 453 32",
+   "cid": "7338712231797543500",
+   "city": "Athens",
+   "far": true,
+   "lat": 39.6641744,
+   "lists": [
+    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
+   ],
+   "lng": 20.850119499999998,
+   "marks": [
+    "unverified"
+   ],
+   "mid": "/g/11smv0y7ls",
+   "name": "The Coffee Shop Ioannina",
+   "note": "",
+   "type": "coffee"
+  },
+  {
    "added": "2027-01-01",
    "address": "Vradeto 440 07",
    "cid": "-2614019635339538051",
@@ -25531,25 +25587,6 @@
    ],
    "mid": "/g/11dxm1wrk7",
    "name": "Kapetan Arkouda Bridge",
-   "note": "",
-   "type": "sights"
-  },
-  {
-   "added": "2026-12-30",
-   "address": "Epar.Od. Asfaka - Vrisochoriou, Zagori 440 07",
-   "cid": "3137740615332386678",
-   "city": "Athens",
-   "far": true,
-   "lat": 39.862114,
-   "lists": [
-    "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
-   ],
-   "lng": 20.7753752,
-   "marks": [
-    "unverified"
-   ],
-   "mid": "/g/12hn57690",
-   "name": "Kokkorou ancient stone bridge",
    "note": "",
    "type": "sights"
   },
@@ -31608,11 +31645,11 @@
    "address": "73 Greenwich Ave, New York, NY 10014, United States",
    "cid": "-5539789009414455958",
    "city": "New York",
-   "lat": 40.736607899999996,
+   "lat": 40.736604199999995,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -74.0012888,
+   "lng": -74.00129299999999,
    "marks": [
     "unverified"
    ],
@@ -34932,11 +34969,11 @@
    "address": "175 Orchard St, New York, NY 10002, United States",
    "cid": "-6314439162183615711",
    "city": "New York",
-   "lat": 40.721755,
+   "lat": 40.7217573,
    "lists": [
     "ESLiHnfITrKgygvbuUgSaHHKwn8h5g"
    ],
-   "lng": -73.98859,
+   "lng": -73.9886214,
    "marks": [
     "unverified"
    ],
